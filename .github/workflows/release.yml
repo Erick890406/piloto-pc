@@ -1,0 +1,46 @@
+name: Publicar Release
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Etiqueta de la release (ej. v1.0.7)"
+        required: true
+        default: "v1.0.7"
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0.x"
+      - name: Compilar servidor Windows
+        run: |
+          cd servidor && ./publicar.sh
+          test -f dist/PilotoPC.exe
+      - name: Empaquetar ZIP de Windows
+        run: |
+          mkdir -p paquete salida
+          cp servidor/dist/PilotoPC.exe paquete/
+          cp -r servidor/dist/catalogo paquete/ 2>/dev/null || true
+          cp -r servidor/dist/web paquete/ 2>/dev/null || true
+          cp instalar.ps1 desinstalar.ps1 paquete/
+          printf 'Piloto-PC\n===========\nInstalar: clic derecho en instalar.ps1 > Ejecutar con PowerShell\nCodigo de emparejamiento: .\\PilotoPC.exe --codigo-emparejamiento\nDesinstalar: .\\desinstalar.ps1\n' > paquete/LEEME.txt
+          (cd paquete && zip -qr ../salida/PilotoPC-Windows.zip .)
+          cp instalar.ps1 desinstalar.ps1 salida/
+      - name: Recuperar APK ya adjunto al borrador y calcular huellas
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download "${{ inputs.version }}" --pattern "PilotoPC-Android.apk" --dir salida || echo "Sin APK previo en la release"
+          cd salida && sha256sum PilotoPC-Windows.zip instalar.ps1 desinstalar.ps1 PilotoPC-Android.apk > SHA256SUMS.txt 2>/dev/null || sha256sum PilotoPC-Windows.zip instalar.ps1 desinstalar.ps1 > SHA256SUMS.txt
+          cat SHA256SUMS.txt; ls -lh
+      - name: Adjuntar y publicar la release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release upload "${{ inputs.version }}" salida/PilotoPC-Windows.zip salida/SHA256SUMS.txt --clobber
+          gh release edit "${{ inputs.version }}" --draft=false
+          gh release view "${{ inputs.version }}"
