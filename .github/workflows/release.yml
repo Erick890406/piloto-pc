@@ -18,6 +18,7 @@ jobs:
           dotnet-version: "8.0.x"
       - name: Compilar servidor Windows
         run: |
+          python3 scripts/generar_icono.py && mv piloto-pc.ico servidor/NexaRemote.Server/piloto-pc.ico
           cd servidor && bash publicar.sh
           test -f dist/PilotoPC.exe
       - name: Empaquetar ZIP de Windows
