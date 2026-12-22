@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Piloto-PC: timón ámbar + cursor hueso, centrado por construcción (54,54). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:pathData="M54,54 L21.6,54 M54,54 L86.4,54 M54,54 L54,86.4"
+        android:strokeColor="#FFB224" android:strokeWidth="7"
+        android:strokeLineCap="round" android:fillColor="#00000000"/>
+    <path android:pathData="M54,21.6 a32.4,32.4 0 1,0 0.001,0 Z"
+        android:strokeColor="#FFB224" android:strokeWidth="7" android:fillColor="#00000000"/>
+    <path android:pathData="M54,44.8 a9.2,9.2 0 1,0 0.001,0 Z" android:fillColor="#FFB224"/>
+    <path android:pathData="M64.8,63.2 L86.4,82.1 L77.2,82.6 L80.5,92.3 L74,95 L70.7,85.9 L63.2,91.3 Z"
+        android:fillColor="#ECE9E2" android:strokeColor="#0B0D10" android:strokeWidth="2"
+        android:strokeLineJoin="round"/>
+</vector>

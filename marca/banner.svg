@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" role="img" aria-label="Piloto-PC — Tu PC en tu mano">
+  <rect width="1280" height="320" fill="#0B0D10"/>
+  <g transform="translate(90,55) scale(1.95)">
+    <rect width="108" height="108" rx="24" fill="#12151A"/>
+    <g stroke="#FFB224" stroke-width="7" stroke-linecap="round">
+      <line x1="54" y1="54" x2="21.6" y2="54"/>
+      <line x1="54" y1="54" x2="86.4" y2="54"/>
+      <line x1="54" y1="54" x2="54" y2="86.4"/>
+    </g>
+    <circle cx="54" cy="54" r="32.4" fill="none" stroke="#FFB224" stroke-width="7"/>
+    <circle cx="54" cy="54" r="9.2" fill="#FFB224"/>
+    <polygon points="64.8,63.2 86.4,82.1 77.2,82.6 80.5,92.3 74,95 70.7,85.9 63.2,91.3"
+             fill="#ECE9E2" stroke="#0B0D10" stroke-width="2" stroke-linejoin="round"/>
+  </g>
+  <text x="360" y="150" font-family="Segoe UI, system-ui, sans-serif" font-size="84" font-weight="700" fill="#ECE9E2">Piloto<tspan fill="#FFB224">-PC</tspan></text>
+  <text x="364" y="215" font-family="Segoe UI, system-ui, sans-serif" font-size="36" fill="#9AA3AD">Tu PC en tu mano · ratón, teclado y pantalla en vivo</text>
+  <rect x="364" y="240" width="120" height="6" rx="3" fill="#FFB224"/>
+</svg>

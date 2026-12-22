@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <!-- Sin UseWindowsForms: el SDK WindowsDesktop no existe en Linux y la
+         solución debe compilar en la VM. El ref-pack llega por NuGet. -->
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>NexaRemote.Server</RootNamespace>
+    <AssemblyName>PilotoPC</AssemblyName>
+    <ApplicationIcon>piloto-pc.ico</ApplicationIcon>
+    <Product>Piloto-PC</Product>
+    <Description>Servidor Piloto-PC: controla tu PC desde tu teléfono en tu red local.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.WindowsDesktop.App" />
+    <ProjectReference Include="..\NexaRemote.Core\NexaRemote.Core.csproj" />
+  </ItemGroup>
+</Project>

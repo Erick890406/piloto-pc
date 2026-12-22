@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0B0D10">
+<link rel="icon" type="image/png" href="favicon.png">
+<title>Piloto-PC — mando web</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<header class="cabecera">
+  <div class="marca" aria-hidden="true"><span class="nucleo"></span></div>
+  <div class="cabecera-texto">
+    <h1>Piloto-PC</h1>
+    <p id="servidor-nombre">Sin conexión</p>
+  </div>
+  <button id="btn-tema" class="btn-icono" type="button" aria-label="Cambiar tema"></button>
+  <span id="estado" class="estado desconectado" role="status">Desconectado</span>
+</header>
+
+<main>
+  <!-- Emparejamiento -->
+  <section id="vista-pair" class="vista activa">
+    <div class="tarjeta pair">
+      <h2>Conecta con tu PC</h2>
+      <p class="suave">Abre Piloto-PC en la PC y escribe aquí el código de
+      6 dígitos que muestra. Caduca a los 5 minutos.</p>
+      <label>Código de emparejamiento
+        <input id="pair-codigo" inputmode="numeric" autocomplete="one-time-code"
+               maxlength="6" pattern="[0-9]{6}" placeholder="000000">
+      </label>
+      <label>Contraseña <span class="suave">(solo si la activaste en la PC)</span>
+        <input id="pair-clave" type="password" autocomplete="current-password">
+      </label>
+      <label>Nombre de este dispositivo
+        <input id="pair-nombre" maxlength="40" value="Navegador web">
+      </label>
+      <button id="btn-pair" class="btn-primario" type="button">Emparejar</button>
+      <button id="btn-reconectar" class="btn-suave" type="button">Reintentar conexión</button>
+      <p id="pair-error" class="error" role="alert"></p>
+      <p class="suave nota">Sin servidor (por ejemplo, abriendo este archivo
+      suelto) la página es solo una maqueta: no controla nada y lo dice.</p>
+    </div>
+  </section>
+
+  <!-- Catálogo -->
+  <section id="vista-mandos" class="vista">
+    <div class="buscador">
+      <span id="icono-buscar" aria-hidden="true"></span>
+      <input id="buscar" type="search" placeholder="Busca un mando: VLC, volumen, Chrome…"
+             aria-label="Buscar mando">
+    </div>
+    <div id="categorias" class="chips" role="tablist" aria-label="Categorías"></div>
+    <div id="rejilla-mandos" class="rejilla-mandos"></div>
+    <p id="mandos-vacio" class="suave centrado" hidden></p>
+  </section>
+
+  <!-- Detalle de un mando de rejilla -->
+  <section id="vista-mando" class="vista">
+    <button class="btn-volver" type="button" data-volver></button>
+    <h2 id="mando-titulo"></h2>
+    <p id="mando-desc" class="suave"></p>
+    <div id="mando-rejilla"></div>
+  </section>
+
+  <!-- Trackpad -->
+  <section id="vista-trackpad" class="vista">
+    <h2>Entrada básica</h2>
+    <p class="suave">Un dedo mueve y toca para clic. Dos dedos: toque para
+    clic derecho, arrastre para desplazar, pellizco para zoom.</p>
+    <div id="trackpad" aria-label="Superficie táctil"></div>
+    <div class="fila-botones">
+      <button class="btn-accion" type="button" data-click="left">Clic izquierdo</button>
+      <button class="btn-accion" type="button" data-click="middle">Central</button>
+      <button class="btn-accion" type="button" data-click="right">Clic derecho</button>
+    </div>
+    <label class="deslizador">Sensibilidad
+      <input id="sensibilidad" type="range" min="5" max="30" value="14">
+    </label>
+  </section>
+
+  <!-- Teclado -->
+  <section id="vista-teclado" class="vista">
+    <h2>Teclado</h2>
+    <label>Texto para enviar a la PC
+      <textarea id="texto" rows="3" placeholder="Escribe aquí y envíalo de una vez…"></textarea>
+    </label>
+    <div class="fila-botones">
+      <button id="btn-enviar-texto" class="btn-primario" type="button">Enviar texto</button>
+      <button id="btn-enviar-enter" class="btn-suave" type="button">Enviar + Enter</button>
+    </div>
+    <h3>Teclas especiales</h3>
+    <div id="teclas-especiales" class="rejilla-teclas"></div>
+    <h3>Modificadores <span class="suave">(toca uno y luego una tecla)</span></h3>
+    <div id="modificadores" class="rejilla-teclas"></div>
+    <h3>Función</h3>
+    <div id="teclas-f" class="rejilla-teclas"></div>
+    <h3>Numérico</h3>
+    <div id="teclas-num" class="rejilla-teclas"></div>
+  </section>
+
+  <!-- Pantalla en vivo -->
+  <section id="vista-pantalla" class="vista">
+    <h2>Pantalla de la PC</h2>
+    <div class="fila-botones">
+      <button id="btn-pantalla-iniciar" class="btn-primario" type="button">Ver pantalla</button>
+      <button id="btn-pantalla-parar" class="btn-suave" type="button">Detener</button>
+    </div>
+    <div class="fila-selects">
+      <label>Calidad
+        <select id="pantalla-calidad">
+          <option value="40">Baja</option>
+          <option value="65" selected>Media</option>
+          <option value="85">Alta</option>
+        </select>
+      </label>
+      <label>Tamaño
+        <select id="pantalla-escala">
+          <option value="0.5">50 %</option>
+          <option value="0.75" selected>75 %</option>
+          <option value="1">100 %</option>
+        </select>
+      </label>
+      <label>Monitor
+        <select id="pantalla-monitor"><option value="0">Principal</option></select>
+      </label>
+    </div>
+    <div id="marco-pantalla">
+      <img id="frame" alt="Pantalla de la PC en vivo" draggable="false">
+      <p id="frame-vacio" class="suave centrado">Pulsa «Ver pantalla» para
+      empezar. Toca la imagen para hacer clic ahí mismo.</p>
+    </div>
+  </section>
+
+  <!-- Más: multimedia, energía, sesión -->
+  <section id="vista-mas" class="vista">
+    <h2>Multimedia y volumen</h2>
+    <div id="mas-multimedia"></div>
+    <h2>Energía</h2>
+    <p class="suave">Apagar, reiniciar y cerrar sesión piden confirmación.</p>
+    <div id="mas-energia"></div>
+    <h2>Sesión</h2>
+    <div class="tarjeta">
+      <p id="sesion-info" class="suave">Sin sesión.</p>
+      <button id="btn-salir" class="btn-suave" type="button">Cerrar sesión web</button>
+    </div>
+  </section>
+</main>
+
+<nav class="barra" aria-label="Secciones">
+  <button type="button" data-vista="mandos" class="activa"></button>
+  <button type="button" data-vista="trackpad"></button>
+  <button type="button" data-vista="teclado"></button>
+  <button type="button" data-vista="pantalla"></button>
+  <button type="button" data-vista="mas"></button>
+</nav>
+
+<div id="modal" class="modal" hidden>
+  <div class="modal-caja" role="alertdialog" aria-modal="true" aria-labelledby="modal-titulo">
+    <h2 id="modal-titulo"></h2>
+    <p id="modal-texto" class="suave"></p>
+    <div class="fila-botones">
+      <button id="modal-no" class="btn-suave" type="button">Cancelar</button>
+      <button id="modal-si" class="btn-peligro" type="button">Sí, hazlo</button>
+    </div>
+  </div>
+</div>
+
+<div id="toast" class="toast" role="status" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>

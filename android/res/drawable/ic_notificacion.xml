@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Piloto-PC: timón centrado, trazo grueso. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp"
+    android:viewportWidth="24" android:viewportHeight="24"
+    android:tint="#FFB224">
+    <path android:pathData="M12,12 L4.8,12 M12,12 L19.2,12 M12,12 L12,19.2"
+        android:strokeColor="#FFFFFF" android:strokeWidth="2.8"
+        android:strokeLineCap="round" android:fillColor="#00000000"/>
+    <path android:pathData="M12,4.8 a7.2,7.2 0 1,0 0.001,0 Z"
+        android:strokeColor="#FFFFFF" android:strokeWidth="2.8" android:fillColor="#00000000"/>
+    <path android:pathData="M12,9.9 a2.1,2.1 0 1,0 0.001,0 Z" android:fillColor="#FFFFFF"/>
+</vector>

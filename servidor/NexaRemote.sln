@@ -1,0 +1,45 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NexaRemote.Core", "NexaRemote.Core\NexaRemote.Core.csproj", "{954983BB-D27D-45FB-BADB-E4F7CFFE421B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NexaRemote.Prueba", "NexaRemote.Prueba\NexaRemote.Prueba.csproj", "{A6A7BBAE-32E4-49E5-BADB-F270804FE6BC}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{E9827C1F-756C-4379-8EB8-FC96AECD0F20}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NexaRemote.Tests", "tests\NexaRemote.Tests\NexaRemote.Tests.csproj", "{0F807C32-A5FE-4B7B-AE45-52F51AE0A14B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NexaRemote.Server", "NexaRemote.Server\NexaRemote.Server.csproj", "{D8AEE007-4233-455E-A676-F837324B0A40}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{954983BB-D27D-45FB-BADB-E4F7CFFE421B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{954983BB-D27D-45FB-BADB-E4F7CFFE421B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{954983BB-D27D-45FB-BADB-E4F7CFFE421B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{954983BB-D27D-45FB-BADB-E4F7CFFE421B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A6A7BBAE-32E4-49E5-BADB-F270804FE6BC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A6A7BBAE-32E4-49E5-BADB-F270804FE6BC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A6A7BBAE-32E4-49E5-BADB-F270804FE6BC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A6A7BBAE-32E4-49E5-BADB-F270804FE6BC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0F807C32-A5FE-4B7B-AE45-52F51AE0A14B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0F807C32-A5FE-4B7B-AE45-52F51AE0A14B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0F807C32-A5FE-4B7B-AE45-52F51AE0A14B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0F807C32-A5FE-4B7B-AE45-52F51AE0A14B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D8AEE007-4233-455E-A676-F837324B0A40}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D8AEE007-4233-455E-A676-F837324B0A40}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D8AEE007-4233-455E-A676-F837324B0A40}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D8AEE007-4233-455E-A676-F837324B0A40}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{0F807C32-A5FE-4B7B-AE45-52F51AE0A14B} = {E9827C1F-756C-4379-8EB8-FC96AECD0F20}
+	EndGlobalSection
+EndGlobal

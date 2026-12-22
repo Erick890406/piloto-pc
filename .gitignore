@@ -1,0 +1,10 @@
+# Artefactos de compilación
+**/bin/
+**/obj/
+**/build/
+**/dist/
+**/dist-fd/
+*.apk
+*.apk.idsig
+*.exe
+*.keystore

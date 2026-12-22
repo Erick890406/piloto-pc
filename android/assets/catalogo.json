@@ -1,0 +1,6727 @@
+{
+ "version": "1.0.0",
+ "remotes": [
+  {
+   "id": "entrada-basica",
+   "name": "Entrada básica",
+   "category": "Esenciales",
+   "icon": "mouse",
+   "description": "Trackpad táctil con clic, clic derecho, scroll y zoom, más teclado.",
+   "layout": [],
+   "pantalla": "trackpad"
+  },
+  {
+   "id": "teclado",
+   "name": "Teclado",
+   "category": "Esenciales",
+   "icon": "keyboard",
+   "description": "Escribe en la PC con el teclado del teléfono.",
+   "layout": [],
+   "pantalla": "teclado"
+  },
+  {
+   "id": "teclado-extendido",
+   "name": "Teclado extendido",
+   "category": "Esenciales",
+   "icon": "keyboard",
+   "description": "F1–F12, modificadores, navegación y teclas especiales.",
+   "layout": [],
+   "pantalla": "teclado-extendido"
+  },
+  {
+   "id": "numerico",
+   "name": "Teclado numérico",
+   "category": "Esenciales",
+   "icon": "number",
+   "description": "Bloque numérico completo para cuentas y datos.",
+   "layout": [],
+   "pantalla": "numerico"
+  },
+  {
+   "id": "enviar-texto",
+   "name": "Enviar texto",
+   "category": "Esenciales",
+   "icon": "text",
+   "description": "Escribe o pega un texto y envíalo de una vez a la PC.",
+   "layout": [],
+   "pantalla": "enviar-texto"
+  },
+  {
+   "id": "rueda-scroll",
+   "name": "Rueda de scroll",
+   "category": "Esenciales",
+   "icon": "scroll",
+   "description": "Rueda táctil para desplazar documentos y páginas.",
+   "layout": [],
+   "pantalla": "scroll"
+  },
+  {
+   "id": "multimedia",
+   "name": "Multimedia",
+   "category": "Esenciales",
+   "icon": "play",
+   "description": "Reproducir, pausar y saltar de pista en cualquier reproductor.",
+   "layout": [
+    {
+     "row": [
+      {
+       "label": "Anterior",
+       "icon": "prev",
+       "action": {
+        "type": "media",
+        "key": "prev"
+       }
+      },
+      {
+       "label": "Reproducir/Pausa",
+       "icon": "play",
+       "action": {
+        "type": "media",
+        "key": "playpause"
+       },
+       "span": 2
+      },
+      {
+       "label": "Siguiente",
+       "icon": "next",
+       "action": {
+        "type": "media",
+        "key": "next"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Detener",
+       "icon": "stop",
+       "action": {
+        "type": "media",
+        "key": "stop"
+       }
+      },
+      {
+       "label": "Silencio",
+       "icon": "mute",
+       "action": {
+        "type": "media",
+        "key": "mute"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Volumen",
+       "slider": {
+        "min": 0,
+        "max": 100,
+        "action": {
+         "type": "media",
+         "key": "volup"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "volumen",
+   "name": "Volumen",
+   "category": "Esenciales",
+   "icon": "volume",
+   "description": "Volumen del sistema con deslizador y silencio.",
+   "layout": [
+    {
+     "row": [
+      {
+       "label": "Volumen −",
+       "icon": "volume-down",
+       "action": {
+        "type": "media",
+        "key": "voldown"
+       }
+      },
+      {
+       "label": "Silencio",
+       "icon": "mute",
+       "action": {
+        "type": "media",
+        "key": "mute"
+       }
+      },
+      {
+       "label": "Volumen +",
+       "icon": "volume",
+       "action": {
+        "type": "media",
+        "key": "volup"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Volumen",
+       "slider": {
+        "min": 0,
+        "max": 100,
+        "action": {
+         "type": "media",
+         "key": "volup"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "energia",
+   "name": "Energía",
+   "category": "Esenciales",
+   "icon": "power",
+   "description": "Bloquear, dormir, apagar o reiniciar la PC. Apagar, reiniciar y cerrar sesión piden confirmación.",
+   "layout": [
+    {
+     "row": [
+      {
+       "label": "Bloquear",
+       "icon": "lock",
+       "action": {
+        "type": "server",
+        "action": "power.lock"
+       }
+      },
+      {
+       "label": "Apagar monitor",
+       "icon": "monitor",
+       "action": {
+        "type": "server",
+        "action": "power.monitorOff"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Dormir",
+       "icon": "moon",
+       "action": {
+        "type": "server",
+        "action": "power.sleep"
+       }
+      },
+      {
+       "label": "Hibernar",
+       "icon": "moon",
+       "action": {
+        "type": "server",
+        "action": "power.hibernate"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Cerrar sesión",
+       "icon": "logout",
+       "action": {
+        "type": "server",
+        "action": "power.logoff",
+        "params": {
+         "confirm": true
+        }
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Reiniciar",
+       "icon": "restart",
+       "action": {
+        "type": "server",
+        "action": "power.restart",
+        "params": {
+         "confirm": true
+        }
+       }
+      },
+      {
+       "label": "Apagar",
+       "icon": "power",
+       "action": {
+        "type": "server",
+        "action": "power.shutdown",
+        "params": {
+         "confirm": true
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pantalla",
+   "name": "Pantalla",
+   "category": "Esenciales",
+   "icon": "monitor",
+   "description": "Mira la pantalla de la PC en vivo y toca para hacer clic.",
+   "layout": [],
+   "pantalla": "pantalla"
+  },
+  {
+   "id": "archivos",
+   "name": "Archivos",
+   "category": "Esenciales",
+   "icon": "folder",
+   "description": "Explora las carpetas permitidas: abrir, descargar y subir.",
+   "layout": [],
+   "pantalla": "archivos"
+  },
+  {
+   "id": "administrador-tareas",
+   "name": "Administrador de tareas",
+   "category": "Esenciales",
+   "icon": "task",
+   "description": "Procesos en marcha: ver, enfocar y terminar.",
+   "layout": [
+    {
+     "row": [
+      {
+       "label": "Abrir administrador",
+       "icon": "task",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "shift",
+         "esc"
+        ]
+       },
+       "span": 2
+      },
+      {
+       "label": "Actualizar lista",
+       "icon": "refresh",
+       "action": {
+        "type": "server",
+        "action": "process.list"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Arriba",
+       "icon": "arrow-up",
+       "action": {
+        "type": "key",
+        "key": "up"
+       }
+      },
+      {
+       "label": "Abajo",
+       "icon": "arrow-down",
+       "action": {
+        "type": "key",
+        "key": "down"
+       }
+      },
+      {
+       "label": "Izquierda",
+       "icon": "arrow-left",
+       "action": {
+        "type": "key",
+        "key": "left"
+       }
+      },
+      {
+       "label": "Derecha",
+       "icon": "arrow-right",
+       "action": {
+        "type": "key",
+        "key": "right"
+       }
+      },
+      {
+       "label": "Aceptar",
+       "icon": "enter",
+       "action": {
+        "type": "key",
+        "key": "enter"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Terminar tarea",
+       "icon": "close",
+       "action": {
+        "type": "key",
+        "key": "delete"
+       }
+      },
+      {
+       "label": "Menú Archivo",
+       "icon": "open",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "alt",
+         "f"
+        ]
+       }
+      },
+      {
+       "label": "Cerrar",
+       "icon": "close",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "alt",
+         "f4"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "comando",
+   "name": "Comando",
+   "category": "Esenciales",
+   "icon": "terminal",
+   "description": "Ejecuta un comando en la PC (solo si lo activas en ajustes).",
+   "layout": [],
+   "pantalla": "comando"
+  },
+  {
+   "id": "rendimiento",
+   "name": "Rendimiento",
+   "category": "Esenciales",
+   "icon": "chart",
+   "description": "CPU, memoria, discos y red de la PC en tiempo real.",
+   "layout": [],
+   "pantalla": "rendimiento"
+  },
+  {
+   "id": "ventanas",
+   "name": "Ventanas",
+   "category": "Esenciales",
+   "icon": "window",
+   "description": "Cambia entre ventanas y acomódalas en la pantalla.",
+   "layout": [
+    {
+     "row": [
+      {
+       "label": "Cambiar ventana",
+       "icon": "window",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "alt",
+         "tab"
+        ]
+       },
+       "span": 2
+      },
+      {
+       "label": "Vista de tareas",
+       "icon": "grid",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "win",
+         "tab"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Acoplar izquierda",
+       "icon": "arrow-left",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "win",
+         "left"
+        ]
+       }
+      },
+      {
+       "label": "Acoplar derecha",
+       "icon": "arrow-right",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "win",
+         "right"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Maximizar",
+       "icon": "expand",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "win",
+         "up"
+        ]
+       }
+      },
+      {
+       "label": "Minimizar",
+       "icon": "arrow-down",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "win",
+         "down"
+        ]
+       }
+      },
+      {
+       "label": "Mostrar escritorio",
+       "icon": "home",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "win",
+         "d"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Cerrar ventana",
+       "icon": "close",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "alt",
+         "f4"
+        ]
+       }
+      },
+      {
+       "label": "Nuevo escritorio",
+       "icon": "plus",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "win",
+         "ctrl",
+         "d"
+        ]
+       }
+      },
+      {
+       "label": "Escritorio siguiente",
+       "icon": "arrow-right",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "win",
+         "ctrl",
+         "right"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lanzador",
+   "name": "Lanzador",
+   "category": "Esenciales",
+   "icon": "launch",
+   "description": "Abre programas y carpetas frecuentes de un toque.",
+   "layout": [
+    {
+     "row": [
+      {
+       "label": "Explorador",
+       "icon": "folder",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "win",
+         "e"
+        ]
+       }
+      },
+      {
+       "label": "Buscar",
+       "icon": "search",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "win",
+         "s"
+        ]
+       }
+      },
+      {
+       "label": "Configuración",
+       "icon": "settings",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "win",
+         "i"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Navegador",
+       "icon": "browser",
+       "action": {
+        "type": "launch",
+        "target": "https://www.google.com"
+       }
+      },
+      {
+       "label": "Bloc de notas",
+       "icon": "text",
+       "action": {
+        "type": "launch",
+        "target": "notepad.exe"
+       }
+      },
+      {
+       "label": "Calculadora",
+       "icon": "number",
+       "action": {
+        "type": "launch",
+        "target": "calc.exe"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Terminal",
+       "icon": "terminal",
+       "action": {
+        "type": "launch",
+        "target": "wt.exe"
+       }
+      },
+      {
+       "label": "Paint",
+       "icon": "image",
+       "action": {
+        "type": "launch",
+        "target": "mspaint.exe"
+       }
+      },
+      {
+       "label": "Panel de control",
+       "icon": "settings",
+       "action": {
+        "type": "launch",
+        "target": "control.exe"
+       }
+      }
+     ]
+    }
+   ],
+   "pantalla": "lanzador"
+  },
+  {
+   "id": "monitor",
+   "name": "Monitor",
+   "category": "Esenciales",
+   "icon": "monitor",
+   "description": "Apaga la pantalla o cambia el modo de proyección.",
+   "layout": [
+    {
+     "row": [
+      {
+       "label": "Apagar monitor",
+       "icon": "monitor",
+       "action": {
+        "type": "server",
+        "action": "power.monitorOff"
+       },
+       "span": 2
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Proyección",
+       "icon": "cast",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "win",
+         "p"
+        ]
+       },
+       "span": 2
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Opción anterior",
+       "icon": "arrow-up",
+       "action": {
+        "type": "key",
+        "key": "up"
+       }
+      },
+      {
+       "label": "Opción siguiente",
+       "icon": "arrow-down",
+       "action": {
+        "type": "key",
+        "key": "down"
+       }
+      },
+      {
+       "label": "Confirmar",
+       "icon": "check",
+       "action": {
+        "type": "key",
+        "key": "enter"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lupa",
+   "name": "Lupa",
+   "category": "Esenciales",
+   "icon": "magnifier",
+   "description": "Lupa de Windows: acercar, alejar y cerrar.",
+   "layout": [
+    {
+     "row": [
+      {
+       "label": "Activar / acercar",
+       "icon": "zoom-in",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "win",
+         "+"
+        ]
+       },
+       "span": 2
+      },
+      {
+       "label": "Alejar",
+       "icon": "zoom-out",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "win",
+         "-"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Cerrar lupa",
+       "icon": "close",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "win",
+         "esc"
+        ]
+       }
+      },
+      {
+       "label": "Invertir colores",
+       "icon": "contrast",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "alt",
+         "i"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bandeja-cd-dvd",
+   "name": "Bandeja CD/DVD",
+   "category": "Esenciales",
+   "icon": "disc",
+   "description": "Abre y cierra la bandeja del lector óptico.",
+   "layout": [
+    {
+     "row": [
+      {
+       "label": "Abrir bandeja",
+       "icon": "disc",
+       "action": {
+        "type": "server",
+        "action": "tray.cd",
+        "params": {
+         "open": true
+        }
+       },
+       "span": 2
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Cerrar bandeja",
+       "icon": "disc",
+       "action": {
+        "type": "server",
+        "action": "tray.cd",
+        "params": {
+         "open": false
+        }
+       },
+       "span": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "portapapeles",
+   "name": "Portapapeles",
+   "category": "Esenciales",
+   "icon": "clipboard",
+   "description": "Lee y escribe el portapapeles de la PC; copiar y pegar.",
+   "layout": [
+    {
+     "row": [
+      {
+       "label": "Copiar",
+       "icon": "copy",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "c"
+        ]
+       }
+      },
+      {
+       "label": "Pegar",
+       "icon": "paste",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "v"
+        ]
+       }
+      },
+      {
+       "label": "Cortar",
+       "icon": "cut",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "x"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Ver portapapeles",
+       "icon": "clipboard",
+       "action": {
+        "type": "server",
+        "action": "clipboard.get"
+       },
+       "span": 2
+      },
+      {
+       "label": "Historial",
+       "icon": "history",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "win",
+         "v"
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "pantalla": "portapapeles"
+  },
+  {
+   "id": "vlc",
+   "name": "Mando para VLC",
+   "category": "Vídeo",
+   "icon": "video",
+   "description": "Reproducir, buscar, volumen y pantalla completa en VLC.",
+   "layout": [
+    {
+     "row": [
+      {
+       "label": "Atrás",
+       "icon": "back",
+       "action": {
+        "type": "key",
+        "key": "left"
+       }
+      },
+      {
+       "label": "Anterior",
+       "icon": "prev",
+       "action": {
+        "type": "key",
+        "key": "p"
+       }
+      },
+      {
+       "label": "Reproducir/Pausa",
+       "icon": "play",
+       "action": {
+        "type": "key",
+        "key": "space"
+       },
+       "span": 2
+      },
+      {
+       "label": "Siguiente",
+       "icon": "next",
+       "action": {
+        "type": "key",
+        "key": "n"
+       }
+      },
+      {
+       "label": "Adelante",
+       "icon": "forward",
+       "action": {
+        "type": "key",
+        "key": "right"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Pantalla completa",
+       "icon": "expand",
+       "action": {
+        "type": "key",
+        "key": "f"
+       },
+       "span": 2
+      },
+      {
+       "label": "Silencio",
+       "icon": "mute",
+       "action": {
+        "type": "key",
+        "key": "m"
+       }
+      },
+      {
+       "label": "Volumen −",
+       "icon": "volume-down",
+       "action": {
+        "type": "key",
+        "key": "down"
+       }
+      },
+      {
+       "label": "Volumen +",
+       "icon": "volume",
+       "action": {
+        "type": "key",
+        "key": "up"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Subtítulos",
+       "icon": "subtitle",
+       "action": {
+        "type": "key",
+        "key": "v"
+       }
+      },
+      {
+       "label": "Audio",
+       "icon": "audio",
+       "action": {
+        "type": "key",
+        "key": "b"
+       }
+      },
+      {
+       "label": "Más lento",
+       "icon": "speed",
+       "action": {
+        "type": "key",
+        "key": "-"
+       }
+      },
+      {
+       "label": "Más rápido",
+       "icon": "speed",
+       "action": {
+        "type": "key",
+        "key": "+"
+       }
+      },
+      {
+       "label": "Lista",
+       "icon": "list",
+       "action": {
+        "type": "key",
+        "key": "l"
+       }
+      },
+      {
+       "label": "Detener",
+       "icon": "stop",
+       "action": {
+        "type": "key",
+        "key": "s"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Captura de imagen",
+       "icon": "camera",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "shift",
+         "s"
+        ]
+       }
+      },
+      {
+       "label": "Aspecto",
+       "icon": "aspect",
+       "action": {
+        "type": "key",
+        "key": "a"
+       }
+      },
+      {
+       "label": "Recortar",
+       "icon": "crop",
+       "action": {
+        "type": "key",
+        "key": "c"
+       }
+      },
+      {
+       "label": "Info",
+       "icon": "info",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "i"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Volumen del sistema",
+       "slider": {
+        "min": 0,
+        "max": 100,
+        "action": {
+         "type": "media",
+         "key": "volup"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vlc-avanzado",
+   "name": "Mando para VLC Avanzado",
+   "category": "Vídeo",
+   "icon": "video",
+   "description": "VLC a fondo: saltos, velocidad, subtítulos, audio y vídeo.",
+   "layout": [
+    {
+     "row": [
+      {
+       "label": "Atrás",
+       "icon": "back",
+       "action": {
+        "type": "key",
+        "key": "left"
+       }
+      },
+      {
+       "label": "Anterior",
+       "icon": "prev",
+       "action": {
+        "type": "key",
+        "key": "p"
+       }
+      },
+      {
+       "label": "Reproducir/Pausa",
+       "icon": "play",
+       "action": {
+        "type": "key",
+        "key": "space"
+       },
+       "span": 2
+      },
+      {
+       "label": "Siguiente",
+       "icon": "next",
+       "action": {
+        "type": "key",
+        "key": "n"
+       }
+      },
+      {
+       "label": "Adelante",
+       "icon": "forward",
+       "action": {
+        "type": "key",
+        "key": "right"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Pantalla completa",
+       "icon": "expand",
+       "action": {
+        "type": "key",
+        "key": "f"
+       },
+       "span": 2
+      },
+      {
+       "label": "Siempre visible",
+       "icon": "window",
+       "action": {
+        "type": "key",
+        "key": "t"
+       }
+      },
+      {
+       "label": "Interfaz mínima",
+       "icon": "grid",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "h"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Salto corto atrás",
+       "icon": "back",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "shift",
+         "left"
+        ]
+       }
+      },
+      {
+       "label": "Salto corto adelante",
+       "icon": "forward",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "shift",
+         "right"
+        ]
+       }
+      },
+      {
+       "label": "Salto largo atrás",
+       "icon": "back",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "left"
+        ]
+       }
+      },
+      {
+       "label": "Salto largo adelante",
+       "icon": "forward",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "right"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Más lento",
+       "icon": "speed",
+       "action": {
+        "type": "key",
+        "key": "-"
+       }
+      },
+      {
+       "label": "Velocidad normal",
+       "icon": "speed",
+       "action": {
+        "type": "key",
+        "key": "="
+       }
+      },
+      {
+       "label": "Más rápido",
+       "icon": "speed",
+       "action": {
+        "type": "key",
+        "key": "+"
+       }
+      },
+      {
+       "label": "Fotograma a fotograma",
+       "icon": "chapter",
+       "action": {
+        "type": "key",
+        "key": "e"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Subtítulos",
+       "icon": "subtitle",
+       "action": {
+        "type": "key",
+        "key": "v"
+       }
+      },
+      {
+       "label": "Retrasar subtítulos",
+       "icon": "clock",
+       "action": {
+        "type": "key",
+        "key": "h"
+       }
+      },
+      {
+       "label": "Adelantar subtítulos",
+       "icon": "clock",
+       "action": {
+        "type": "key",
+        "key": "g"
+       }
+      },
+      {
+       "label": "Pista de audio",
+       "icon": "audio",
+       "action": {
+        "type": "key",
+        "key": "b"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Volumen −",
+       "icon": "volume-down",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "down"
+        ]
+       }
+      },
+      {
+       "label": "Silencio",
+       "icon": "mute",
+       "action": {
+        "type": "key",
+        "key": "m"
+       }
+      },
+      {
+       "label": "Volumen +",
+       "icon": "volume",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "up"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Lista",
+       "icon": "list",
+       "action": {
+        "type": "key",
+        "key": "l"
+       }
+      },
+      {
+       "label": "Aleatorio",
+       "icon": "shuffle",
+       "action": {
+        "type": "key",
+        "key": "r"
+       }
+      },
+      {
+       "label": "Repetir",
+       "icon": "repeat",
+       "action": {
+        "type": "key",
+        "key": "r"
+       }
+      },
+      {
+       "label": "Captura",
+       "icon": "camera",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "shift",
+         "s"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Abrir archivo",
+       "icon": "open",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "o"
+        ]
+       }
+      },
+      {
+       "label": "Preferencias",
+       "icon": "settings",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "p"
+        ]
+       }
+      },
+      {
+       "label": "Detener",
+       "icon": "stop",
+       "action": {
+        "type": "key",
+        "key": "s"
+       }
+      },
+      {
+       "label": "Salir",
+       "icon": "close",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "q"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Volumen del sistema",
+       "slider": {
+        "min": 0,
+        "max": 100,
+        "action": {
+         "type": "media",
+         "key": "volup"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mpc-hc",
+   "name": "Mando para MPC-HC",
+   "category": "Vídeo",
+   "icon": "video",
+   "description": "Control completo de MPC-HC.",
+   "layout": [
+    {
+     "row": [
+      {
+       "label": "Atrás",
+       "icon": "back",
+       "action": {
+        "type": "key",
+        "key": "left"
+       }
+      },
+      {
+       "label": "Anterior",
+       "icon": "prev",
+       "action": {
+        "type": "key",
+        "key": "pageup"
+       }
+      },
+      {
+       "label": "Reproducir/Pausa",
+       "icon": "play",
+       "action": {
+        "type": "key",
+        "key": "space"
+       },
+       "span": 2
+      },
+      {
+       "label": "Siguiente",
+       "icon": "next",
+       "action": {
+        "type": "key",
+        "key": "pagedown"
+       }
+      },
+      {
+       "label": "Adelante",
+       "icon": "forward",
+       "action": {
+        "type": "key",
+        "key": "right"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Pantalla completa",
+       "icon": "expand",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "alt",
+         "enter"
+        ]
+       },
+       "span": 2
+      },
+      {
+       "label": "Silencio",
+       "icon": "mute",
+       "action": {
+        "type": "key",
+        "key": "m"
+       }
+      },
+      {
+       "label": "Volumen −",
+       "icon": "volume-down",
+       "action": {
+        "type": "key",
+        "key": "down"
+       }
+      },
+      {
+       "label": "Volumen +",
+       "icon": "volume",
+       "action": {
+        "type": "key",
+        "key": "up"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Subtítulos",
+       "icon": "subtitle",
+       "action": {
+        "type": "key",
+        "key": "s"
+       }
+      },
+      {
+       "label": "Audio",
+       "icon": "audio",
+       "action": {
+        "type": "key",
+        "key": "a"
+       }
+      },
+      {
+       "label": "Más lento",
+       "icon": "speed",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "down"
+        ]
+       }
+      },
+      {
+       "label": "Más rápido",
+       "icon": "speed",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "up"
+        ]
+       }
+      },
+      {
+       "label": "Detener",
+       "icon": "stop",
+       "action": {
+        "type": "key",
+        "key": "."
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Ir a…",
+       "icon": "clock",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "g"
+        ]
+       }
+      },
+      {
+       "label": "Captura",
+       "icon": "camera",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "alt",
+         "i"
+        ]
+       }
+      },
+      {
+       "label": "Aspecto",
+       "icon": "aspect",
+       "action": {
+        "type": "key",
+        "key": "a"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Volumen del sistema",
+       "slider": {
+        "min": 0,
+        "max": 100,
+        "action": {
+         "type": "media",
+         "key": "volup"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mpc-be",
+   "name": "Mando para MPC-BE",
+   "category": "Vídeo",
+   "icon": "video",
+   "description": "Control completo de MPC-BE.",
+   "layout": [
+    {
+     "row": [
+      {
+       "label": "Atrás",
+       "icon": "back",
+       "action": {
+        "type": "key",
+        "key": "left"
+       }
+      },
+      {
+       "label": "Anterior",
+       "icon": "prev",
+       "action": {
+        "type": "key",
+        "key": "pageup"
+       }
+      },
+      {
+       "label": "Reproducir/Pausa",
+       "icon": "play",
+       "action": {
+        "type": "key",
+        "key": "space"
+       },
+       "span": 2
+      },
+      {
+       "label": "Siguiente",
+       "icon": "next",
+       "action": {
+        "type": "key",
+        "key": "pagedown"
+       }
+      },
+      {
+       "label": "Adelante",
+       "icon": "forward",
+       "action": {
+        "type": "key",
+        "key": "right"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Pantalla completa",
+       "icon": "expand",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "alt",
+         "enter"
+        ]
+       },
+       "span": 2
+      },
+      {
+       "label": "Silencio",
+       "icon": "mute",
+       "action": {
+        "type": "key",
+        "key": "m"
+       }
+      },
+      {
+       "label": "Volumen −",
+       "icon": "volume-down",
+       "action": {
+        "type": "key",
+        "key": "down"
+       }
+      },
+      {
+       "label": "Volumen +",
+       "icon": "volume",
+       "action": {
+        "type": "key",
+        "key": "up"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Subtítulos",
+       "icon": "subtitle",
+       "action": {
+        "type": "key",
+        "key": "s"
+       }
+      },
+      {
+       "label": "Audio",
+       "icon": "audio",
+       "action": {
+        "type": "key",
+        "key": "a"
+       }
+      },
+      {
+       "label": "Detener",
+       "icon": "stop",
+       "action": {
+        "type": "key",
+        "key": "."
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Más lento",
+       "icon": "speed",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "down"
+        ]
+       }
+      },
+      {
+       "label": "Más rápido",
+       "icon": "speed",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "up"
+        ]
+       }
+      },
+      {
+       "label": "Captura",
+       "icon": "camera",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "alt",
+         "i"
+        ]
+       }
+      },
+      {
+       "label": "Lista",
+       "icon": "list",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "7"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Volumen del sistema",
+       "slider": {
+        "min": 0,
+        "max": 100,
+        "action": {
+         "type": "media",
+         "key": "volup"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "potplayer",
+   "name": "Mando para PotPlayer",
+   "category": "Vídeo",
+   "icon": "video",
+   "description": "PotPlayer: saltos, velocidad, subtítulos y captura.",
+   "layout": [
+    {
+     "row": [
+      {
+       "label": "Atrás",
+       "icon": "back",
+       "action": {
+        "type": "key",
+        "key": "left"
+       }
+      },
+      {
+       "label": "Anterior",
+       "icon": "prev",
+       "action": {
+        "type": "key",
+        "key": "pageup"
+       }
+      },
+      {
+       "label": "Reproducir/Pausa",
+       "icon": "play",
+       "action": {
+        "type": "key",
+        "key": "space"
+       },
+       "span": 2
+      },
+      {
+       "label": "Siguiente",
+       "icon": "next",
+       "action": {
+        "type": "key",
+        "key": "pagedown"
+       }
+      },
+      {
+       "label": "Adelante",
+       "icon": "forward",
+       "action": {
+        "type": "key",
+        "key": "right"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Pantalla completa",
+       "icon": "expand",
+       "action": {
+        "type": "key",
+        "key": "enter"
+       },
+       "span": 2
+      },
+      {
+       "label": "Silencio",
+       "icon": "mute",
+       "action": {
+        "type": "key",
+        "key": "m"
+       }
+      },
+      {
+       "label": "Volumen −",
+       "icon": "volume-down",
+       "action": {
+        "type": "key",
+        "key": "down"
+       }
+      },
+      {
+       "label": "Volumen +",
+       "icon": "volume",
+       "action": {
+        "type": "key",
+        "key": "up"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Subtítulos",
+       "icon": "subtitle",
+       "action": {
+        "type": "key",
+        "key": "v"
+       }
+      },
+      {
+       "label": "Audio",
+       "icon": "audio",
+       "action": {
+        "type": "key",
+        "key": "a"
+       }
+      },
+      {
+       "label": "Más lento",
+       "icon": "speed",
+       "action": {
+        "type": "key",
+        "key": "x"
+       }
+      },
+      {
+       "label": "Más rápido",
+       "icon": "speed",
+       "action": {
+        "type": "key",
+        "key": "c"
+       }
+      },
+      {
+       "label": "Detener",
+       "icon": "stop",
+       "action": {
+        "type": "key",
+        "key": "f4"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Captura",
+       "icon": "camera",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "e"
+        ]
+       }
+      },
+      {
+       "label": "Lista",
+       "icon": "list",
+       "action": {
+        "type": "key",
+        "key": "f6"
+       }
+      },
+      {
+       "label": "Detener",
+       "icon": "stop",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "f4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Volumen del sistema",
+       "slider": {
+        "min": 0,
+        "max": 100,
+        "action": {
+         "type": "media",
+         "key": "volup"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bsplayer",
+   "name": "Mando para BSPlayer",
+   "category": "Vídeo",
+   "icon": "video",
+   "description": "BSPlayer con subtítulos y velocidad.",
+   "layout": [
+    {
+     "row": [
+      {
+       "label": "Atrás",
+       "icon": "back",
+       "action": {
+        "type": "key",
+        "key": "left"
+       }
+      },
+      {
+       "label": "Anterior",
+       "icon": "prev",
+       "action": {
+        "type": "key",
+        "key": "pageup"
+       }
+      },
+      {
+       "label": "Reproducir/Pausa",
+       "icon": "play",
+       "action": {
+        "type": "key",
+        "key": "space"
+       },
+       "span": 2
+      },
+      {
+       "label": "Siguiente",
+       "icon": "next",
+       "action": {
+        "type": "key",
+        "key": "pagedown"
+       }
+      },
+      {
+       "label": "Adelante",
+       "icon": "forward",
+       "action": {
+        "type": "key",
+        "key": "right"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Pantalla completa",
+       "icon": "expand",
+       "action": {
+        "type": "key",
+        "key": "f"
+       },
+       "span": 2
+      },
+      {
+       "label": "Silencio",
+       "icon": "mute",
+       "action": {
+        "type": "key",
+        "key": "m"
+       }
+      },
+      {
+       "label": "Volumen −",
+       "icon": "volume-down",
+       "action": {
+        "type": "key",
+        "key": "down"
+       }
+      },
+      {
+       "label": "Volumen +",
+       "icon": "volume",
+       "action": {
+        "type": "key",
+        "key": "up"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Subtítulos",
+       "icon": "subtitle",
+       "action": {
+        "type": "key",
+        "key": "s"
+       }
+      },
+      {
+       "label": "Más lento",
+       "icon": "speed",
+       "action": {
+        "type": "key",
+        "key": "-"
+       }
+      },
+      {
+       "label": "Más rápido",
+       "icon": "speed",
+       "action": {
+        "type": "key",
+        "key": "+"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Captura",
+       "icon": "camera",
+       "action": {
+        "type": "key",
+        "key": "p"
+       }
+      },
+      {
+       "label": "Aspecto",
+       "icon": "aspect",
+       "action": {
+        "type": "key",
+        "key": "a"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Volumen del sistema",
+       "slider": {
+        "min": 0,
+        "max": 100,
+        "action": {
+         "type": "media",
+         "key": "volup"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gom",
+   "name": "Mando para GOM Player",
+   "category": "Vídeo",
+   "icon": "video",
+   "description": "GOM Player: reproducción y saltos.",
+   "layout": [
+    {
+     "row": [
+      {
+       "label": "Atrás",
+       "icon": "back",
+       "action": {
+        "type": "key",
+        "key": "left"
+       }
+      },
+      {
+       "label": "Anterior",
+       "icon": "prev",
+       "action": {
+        "type": "key",
+        "key": "pageup"
+       }
+      },
+      {
+       "label": "Reproducir/Pausa",
+       "icon": "play",
+       "action": {
+        "type": "key",
+        "key": "space"
+       },
+       "span": 2
+      },
+      {
+       "label": "Siguiente",
+       "icon": "next",
+       "action": {
+        "type": "key",
+        "key": "pagedown"
+       }
+      },
+      {
+       "label": "Adelante",
+       "icon": "forward",
+       "action": {
+        "type": "key",
+        "key": "right"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Pantalla completa",
+       "icon": "expand",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "enter"
+        ]
+       },
+       "span": 2
+      },
+      {
+       "label": "Silencio",
+       "icon": "mute",
+       "action": {
+        "type": "key",
+        "key": "m"
+       }
+      },
+      {
+       "label": "Volumen −",
+       "icon": "volume-down",
+       "action": {
+        "type": "key",
+        "key": "down"
+       }
+      },
+      {
+       "label": "Volumen +",
+       "icon": "volume",
+       "action": {
+        "type": "key",
+        "key": "up"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Subtítulos",
+       "icon": "subtitle",
+       "action": {
+        "type": "key",
+        "key": "s"
+       }
+      },
+      {
+       "label": "Más lento",
+       "icon": "speed",
+       "action": {
+        "type": "key",
+        "key": "x"
+       }
+      },
+      {
+       "label": "Más rápido",
+       "icon": "speed",
+       "action": {
+        "type": "key",
+        "key": "c"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Captura",
+       "icon": "camera",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "e"
+        ]
+       }
+      },
+      {
+       "label": "Lista",
+       "icon": "list",
+       "action": {
+        "type": "key",
+        "key": "f8"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Volumen del sistema",
+       "slider": {
+        "min": 0,
+        "max": 100,
+        "action": {
+         "type": "media",
+         "key": "volup"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kmplayer",
+   "name": "Mando para KMPlayer",
+   "category": "Vídeo",
+   "icon": "video",
+   "description": "KMPlayer con subtítulos, audio y velocidad.",
+   "layout": [
+    {
+     "row": [
+      {
+       "label": "Atrás",
+       "icon": "back",
+       "action": {
+        "type": "key",
+        "key": "left"
+       }
+      },
+      {
+       "label": "Anterior",
+       "icon": "prev",
+       "action": {
+        "type": "key",
+        "key": "pageup"
+       }
+      },
+      {
+       "label": "Reproducir/Pausa",
+       "icon": "play",
+       "action": {
+        "type": "key",
+        "key": "space"
+       },
+       "span": 2
+      },
+      {
+       "label": "Siguiente",
+       "icon": "next",
+       "action": {
+        "type": "key",
+        "key": "pagedown"
+       }
+      },
+      {
+       "label": "Adelante",
+       "icon": "forward",
+       "action": {
+        "type": "key",
+        "key": "right"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Pantalla completa",
+       "icon": "expand",
+       "action": {
+        "type": "key",
+        "key": "enter"
+       },
+       "span": 2
+      },
+      {
+       "label": "Silencio",
+       "icon": "mute",
+       "action": {
+        "type": "key",
+        "key": "m"
+       }
+      },
+      {
+       "label": "Volumen −",
+       "icon": "volume-down",
+       "action": {
+        "type": "key",
+        "key": "down"
+       }
+      },
+      {
+       "label": "Volumen +",
+       "icon": "volume",
+       "action": {
+        "type": "key",
+        "key": "up"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Subtítulos",
+       "icon": "subtitle",
+       "action": {
+        "type": "key",
+        "key": "x"
+       }
+      },
+      {
+       "label": "Audio",
+       "icon": "audio",
+       "action": {
+        "type": "key",
+        "key": "a"
+       }
+      },
+      {
+       "label": "Más lento",
+       "icon": "speed",
+       "action": {
+        "type": "key",
+        "key": "-"
+       }
+      },
+      {
+       "label": "Más rápido",
+       "icon": "speed",
+       "action": {
+        "type": "key",
+        "key": "+"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Captura",
+       "icon": "camera",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "a"
+        ]
+       }
+      },
+      {
+       "label": "Lista",
+       "icon": "list",
+       "action": {
+        "type": "key",
+        "key": "f6"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Volumen del sistema",
+       "slider": {
+        "min": 0,
+        "max": 100,
+        "action": {
+         "type": "media",
+         "key": "volup"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "foobar2000",
+   "name": "Mando para foobar2000",
+   "category": "Música",
+   "icon": "music",
+   "description": "foobar2000: pistas y volumen del sistema.",
+   "layout": [
+    {
+     "row": [
+      {
+       "label": "Anterior",
+       "icon": "prev",
+       "action": {
+        "type": "media",
+        "key": "prev"
+       }
+      },
+      {
+       "label": "Reproducir/Pausa",
+       "icon": "play",
+       "action": {
+        "type": "media",
+        "key": "playpause"
+       },
+       "span": 2
+      },
+      {
+       "label": "Siguiente",
+       "icon": "next",
+       "action": {
+        "type": "media",
+        "key": "next"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Buscar",
+       "icon": "search",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "f"
+        ]
+       }
+      },
+      {
+       "label": "Silencio",
+       "icon": "mute",
+       "action": {
+        "type": "media",
+        "key": "mute"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Volumen del sistema",
+       "slider": {
+        "min": 0,
+        "max": 100,
+        "action": {
+         "type": "media",
+         "key": "volup"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "winamp",
+   "name": "Mando para Winamp",
+   "category": "Música",
+   "icon": "music",
+   "description": "Winamp clásico: transporte, aleatorio y repetición.",
+   "layout": [
+    {
+     "row": [
+      {
+       "label": "Anterior",
+       "icon": "prev",
+       "action": {
+        "type": "key",
+        "key": "z"
+       }
+      },
+      {
+       "label": "Reproducir/Pausa",
+       "icon": "play",
+       "action": {
+        "type": "key",
+        "key": "x"
+       },
+       "span": 2
+      },
+      {
+       "label": "Siguiente",
+       "icon": "next",
+       "action": {
+        "type": "key",
+        "key": "b"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Detener",
+       "icon": "stop",
+       "action": {
+        "type": "key",
+        "key": "v"
+       }
+      },
+      {
+       "label": "Aleatorio",
+       "icon": "shuffle",
+       "action": {
+        "type": "key",
+        "key": "s"
+       }
+      },
+      {
+       "label": "Repetir",
+       "icon": "repeat",
+       "action": {
+        "type": "key",
+        "key": "r"
+       }
+      },
+      {
+       "label": "Buscar",
+       "icon": "search",
+       "action": {
+        "type": "key",
+        "key": "j"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Volumen −",
+       "icon": "volume-down",
+       "action": {
+        "type": "key",
+        "key": "down"
+       }
+      },
+      {
+       "label": "Volumen +",
+       "icon": "volume",
+       "action": {
+        "type": "key",
+        "key": "up"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Volumen del sistema",
+       "slider": {
+        "min": 0,
+        "max": 100,
+        "action": {
+         "type": "media",
+         "key": "volup"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "musicbee",
+   "name": "Mando para MusicBee",
+   "category": "Música",
+   "icon": "music",
+   "description": "MusicBee: transporte y búsqueda.",
+   "layout": [
+    {
+     "row": [
+      {
+       "label": "Anterior",
+       "icon": "prev",
+       "action": {
+        "type": "media",
+        "key": "prev"
+       }
+      },
+      {
+       "label": "Reproducir/Pausa",
+       "icon": "play",
+       "action": {
+        "type": "media",
+        "key": "playpause"
+       },
+       "span": 2
+      },
+      {
+       "label": "Siguiente",
+       "icon": "next",
+       "action": {
+        "type": "media",
+        "key": "next"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Aleatorio",
+       "icon": "shuffle",
+       "action": {
+        "type": "media",
+        "key": "playpause"
+       }
+      },
+      {
+       "label": "Buscar",
+       "icon": "search",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "f"
+        ]
+       }
+      },
+      {
+       "label": "Silencio",
+       "icon": "mute",
+       "action": {
+        "type": "media",
+        "key": "mute"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Buscar de verdad",
+       "icon": "search",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "f"
+        ]
+       }
+      },
+      {
+       "label": "Silencio",
+       "icon": "mute",
+       "action": {
+        "type": "media",
+        "key": "mute"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Volumen del sistema",
+       "slider": {
+        "min": 0,
+        "max": 100,
+        "action": {
+         "type": "media",
+         "key": "volup"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itunes",
+   "name": "Mando para iTunes",
+   "category": "Música",
+   "icon": "music",
+   "description": "iTunes / Apple Music en Windows.",
+   "layout": [
+    {
+     "row": [
+      {
+       "label": "Anterior",
+       "icon": "prev",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "left"
+        ]
+       }
+      },
+      {
+       "label": "Reproducir/Pausa",
+       "icon": "play",
+       "action": {
+        "type": "key",
+        "key": "space"
+       },
+       "span": 2
+      },
+      {
+       "label": "Siguiente",
+       "icon": "next",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "right"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Aleatorio",
+       "icon": "shuffle",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "s"
+        ]
+       }
+      },
+      {
+       "label": "Repetir",
+       "icon": "repeat",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "r"
+        ]
+       }
+      },
+      {
+       "label": "Buscar",
+       "icon": "search",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "f"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Volumen −",
+       "icon": "volume-down",
+       "action": {
+        "type": "key",
+        "key": "down"
+       }
+      },
+      {
+       "label": "Volumen +",
+       "icon": "volume",
+       "action": {
+        "type": "key",
+        "key": "up"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Buscar",
+       "icon": "search",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "f"
+        ]
+       }
+      },
+      {
+       "label": "Mini reproductor",
+       "icon": "window",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "shift",
+         "m"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Volumen del sistema",
+       "slider": {
+        "min": 0,
+        "max": 100,
+        "action": {
+         "type": "media",
+         "key": "volup"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spotify",
+   "name": "Mando para Spotify",
+   "category": "Música",
+   "icon": "music",
+   "description": "Spotify: reproducir, buscar, me gusta y volumen.",
+   "layout": [
+    {
+     "row": [
+      {
+       "label": "Anterior",
+       "icon": "prev",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "left"
+        ]
+       }
+      },
+      {
+       "label": "Reproducir/Pausa",
+       "icon": "play",
+       "action": {
+        "type": "key",
+        "key": "space"
+       },
+       "span": 2
+      },
+      {
+       "label": "Siguiente",
+       "icon": "next",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "right"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Aleatorio",
+       "icon": "shuffle",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "s"
+        ]
+       }
+      },
+      {
+       "label": "Repetir",
+       "icon": "repeat",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "r"
+        ]
+       }
+      },
+      {
+       "label": "Me gusta",
+       "icon": "heart",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "alt",
+         "shift",
+         "b"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Buscar",
+       "icon": "search",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "k"
+        ]
+       },
+       "span": 2
+      },
+      {
+       "label": "Inicio",
+       "icon": "home",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "alt",
+         "shift",
+         "h"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Volumen −",
+       "icon": "volume-down",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "down"
+        ]
+       }
+      },
+      {
+       "label": "Volumen +",
+       "icon": "volume",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "up"
+        ]
+       }
+      },
+      {
+       "label": "Silencio",
+       "icon": "mute",
+       "action": {
+        "type": "media",
+        "key": "mute"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Atrás 15 s",
+       "icon": "back",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "shift",
+         "left"
+        ]
+       }
+      },
+      {
+       "label": "Adelante 15 s",
+       "icon": "forward",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "shift",
+         "right"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Volumen del sistema",
+       "slider": {
+        "min": 0,
+        "max": 100,
+        "action": {
+         "type": "media",
+         "key": "volup"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kodi",
+   "name": "Mando para Kodi",
+   "category": "Centro multimedia",
+   "icon": "tv",
+   "description": "Kodi con cruceta, reproducción y menús.",
+   "layout": [
+    {
+     "row": [
+      {
+       "label": "Arriba",
+       "icon": "arrow-up",
+       "action": {
+        "type": "key",
+        "key": "up"
+       }
+      },
+      {
+       "label": "Abajo",
+       "icon": "arrow-down",
+       "action": {
+        "type": "key",
+        "key": "down"
+       }
+      },
+      {
+       "label": "Izquierda",
+       "icon": "arrow-left",
+       "action": {
+        "type": "key",
+        "key": "left"
+       }
+      },
+      {
+       "label": "Derecha",
+       "icon": "arrow-right",
+       "action": {
+        "type": "key",
+        "key": "right"
+       }
+      },
+      {
+       "label": "Aceptar",
+       "icon": "enter",
+       "action": {
+        "type": "key",
+        "key": "enter"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Atrás",
+       "icon": "back",
+       "action": {
+        "type": "key",
+        "key": "backspace"
+       }
+      },
+      {
+       "label": "Menú contextual",
+       "icon": "dots",
+       "action": {
+        "type": "key",
+        "key": "c"
+       }
+      },
+      {
+       "label": "Inicio",
+       "icon": "home",
+       "action": {
+        "type": "key",
+        "key": "esc"
+       }
+      },
+      {
+       "label": "Info",
+       "icon": "info",
+       "action": {
+        "type": "key",
+        "key": "i"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Atrás",
+       "icon": "back",
+       "action": {
+        "type": "key",
+        "key": "left"
+       }
+      },
+      {
+       "label": "Reproducir/Pausa",
+       "icon": "play",
+       "action": {
+        "type": "key",
+        "key": "space"
+       },
+       "span": 2
+      },
+      {
+       "label": "Adelante",
+       "icon": "forward",
+       "action": {
+        "type": "key",
+        "key": "right"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Pantalla completa",
+       "icon": "expand",
+       "action": {
+        "type": "key",
+        "key": "tab"
+       }
+      },
+      {
+       "label": "Subtítulos",
+       "icon": "subtitle",
+       "action": {
+        "type": "key",
+        "key": "l"
+       }
+      },
+      {
+       "label": "Audio",
+       "icon": "audio",
+       "action": {
+        "type": "key",
+        "key": "a"
+       }
+      },
+      {
+       "label": "Detener",
+       "icon": "stop",
+       "action": {
+        "type": "key",
+        "key": "x"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Volumen −",
+       "icon": "volume-down",
+       "action": {
+        "type": "key",
+        "key": "-"
+       }
+      },
+      {
+       "label": "Silencio",
+       "icon": "mute",
+       "action": {
+        "type": "key",
+        "key": "f8"
+       }
+      },
+      {
+       "label": "Volumen +",
+       "icon": "volume",
+       "action": {
+        "type": "key",
+        "key": "+"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Buscar",
+       "icon": "search",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "f"
+        ]
+       }
+      },
+      {
+       "label": "Favoritos",
+       "icon": "star",
+       "action": {
+        "type": "key",
+        "key": "q"
+       }
+      },
+      {
+       "label": "Reproducir ahora",
+       "icon": "list",
+       "action": {
+        "type": "key",
+        "key": "n"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "plex",
+   "name": "Mando para Plex",
+   "category": "Centro multimedia",
+   "icon": "film",
+   "description": "Plex en el navegador o la app: reproducción y navegación.",
+   "layout": [
+    {
+     "row": [
+      {
+       "label": "Arriba",
+       "icon": "arrow-up",
+       "action": {
+        "type": "key",
+        "key": "up"
+       }
+      },
+      {
+       "label": "Abajo",
+       "icon": "arrow-down",
+       "action": {
+        "type": "key",
+        "key": "down"
+       }
+      },
+      {
+       "label": "Izquierda",
+       "icon": "arrow-left",
+       "action": {
+        "type": "key",
+        "key": "left"
+       }
+      },
+      {
+       "label": "Derecha",
+       "icon": "arrow-right",
+       "action": {
+        "type": "key",
+        "key": "right"
+       }
+      },
+      {
+       "label": "Aceptar",
+       "icon": "enter",
+       "action": {
+        "type": "key",
+        "key": "enter"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Atrás",
+       "icon": "back",
+       "action": {
+        "type": "key",
+        "key": "left"
+       }
+      },
+      {
+       "label": "Reproducir/Pausa",
+       "icon": "play",
+       "action": {
+        "type": "key",
+        "key": "space"
+       },
+       "span": 2
+      },
+      {
+       "label": "Adelante",
+       "icon": "forward",
+       "action": {
+        "type": "key",
+        "key": "right"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Pantalla completa",
+       "icon": "expand",
+       "action": {
+        "type": "key",
+        "key": "f"
+       }
+      },
+      {
+       "label": "Subtítulos",
+       "icon": "subtitle",
+       "action": {
+        "type": "key",
+        "key": "s"
+       }
+      },
+      {
+       "label": "Silencio",
+       "icon": "mute",
+       "action": {
+        "type": "key",
+        "key": "m"
+       }
+      },
+      {
+       "label": "Detener",
+       "icon": "stop",
+       "action": {
+        "type": "key",
+        "key": "esc"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Volumen −",
+       "icon": "volume-down",
+       "action": {
+        "type": "key",
+        "key": "down"
+       }
+      },
+      {
+       "label": "Volumen +",
+       "icon": "volume",
+       "action": {
+        "type": "key",
+        "key": "up"
+       }
+      },
+      {
+       "label": "Buscar",
+       "icon": "search",
+       "action": {
+        "type": "key",
+        "key": "/"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "powerpoint-basico",
+   "name": "PowerPoint básico",
+   "category": "Presentaciones",
+   "icon": "presentation",
+   "description": "Pasa diapositivas y presenta sin tocar la PC.",
+   "layout": [
+    {
+     "row": [
+      {
+       "label": "Anterior",
+       "icon": "prev",
+       "action": {
+        "type": "key",
+        "key": "pageup"
+       }
+      },
+      {
+       "label": "Siguiente",
+       "icon": "next",
+       "action": {
+        "type": "key",
+        "key": "pagedown"
+       },
+       "span": 2
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Empezar",
+       "icon": "play",
+       "action": {
+        "type": "key",
+        "key": "f5"
+       },
+       "span": 2
+      },
+      {
+       "label": "Desde esta",
+       "icon": "slide",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "shift",
+         "f5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Pantalla en negro",
+       "icon": "monitor",
+       "action": {
+        "type": "key",
+        "key": "b"
+       }
+      },
+      {
+       "label": "Pantalla en blanco",
+       "icon": "sun",
+       "action": {
+        "type": "key",
+        "key": "w"
+       }
+      },
+      {
+       "label": "Salir",
+       "icon": "close",
+       "action": {
+        "type": "key",
+        "key": "esc"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "powerpoint-avanzado",
+   "name": "PowerPoint avanzado",
+   "category": "Presentaciones",
+   "icon": "presentation",
+   "description": "Presentador completo: puntero, tinta, zoom y diapositivas.",
+   "layout": [
+    {
+     "row": [
+      {
+       "label": "Anterior",
+       "icon": "prev",
+       "action": {
+        "type": "key",
+        "key": "pageup"
+       }
+      },
+      {
+       "label": "Siguiente",
+       "icon": "next",
+       "action": {
+        "type": "key",
+        "key": "pagedown"
+       },
+       "span": 2
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Empezar",
+       "icon": "play",
+       "action": {
+        "type": "key",
+        "key": "f5"
+       }
+      },
+      {
+       "label": "Desde esta",
+       "icon": "slide",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "shift",
+         "f5"
+        ]
+       }
+      },
+      {
+       "label": "Salir",
+       "icon": "close",
+       "action": {
+        "type": "key",
+        "key": "esc"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Primera",
+       "icon": "home",
+       "action": {
+        "type": "key",
+        "key": "home"
+       }
+      },
+      {
+       "label": "Última",
+       "icon": "chapter",
+       "action": {
+        "type": "key",
+        "key": "end"
+       }
+      },
+      {
+       "label": "Ir a diapositiva…",
+       "icon": "number",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "g"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Puntero láser",
+       "icon": "magnifier",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "l"
+        ]
+       }
+      },
+      {
+       "label": "Pluma",
+       "icon": "text",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "p"
+        ]
+       }
+      },
+      {
+       "label": "Borrar tinta",
+       "icon": "trash",
+       "action": {
+        "type": "key",
+        "key": "e"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Ver todas",
+       "icon": "grid",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "s"
+        ]
+       }
+      },
+      {
+       "label": "Vista presentador",
+       "icon": "monitor",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "alt",
+         "f5"
+        ]
+       }
+      },
+      {
+       "label": "Pausa",
+       "icon": "pause",
+       "action": {
+        "type": "key",
+        "key": "s"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Pantalla en negro",
+       "icon": "monitor",
+       "action": {
+        "type": "key",
+        "key": "b"
+       }
+      },
+      {
+       "label": "Pantalla en blanco",
+       "icon": "sun",
+       "action": {
+        "type": "key",
+        "key": "w"
+       }
+      },
+      {
+       "label": "Ocultar puntero",
+       "icon": "mouse",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "h"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "presentaciones-google",
+   "name": "Presentaciones de Google",
+   "category": "Presentaciones",
+   "icon": "presentation",
+   "description": "Google Slides en el navegador: presentar y navegar.",
+   "layout": [
+    {
+     "row": [
+      {
+       "label": "Anterior",
+       "icon": "prev",
+       "action": {
+        "type": "key",
+        "key": "pageup"
+       }
+      },
+      {
+       "label": "Siguiente",
+       "icon": "next",
+       "action": {
+        "type": "key",
+        "key": "pagedown"
+       },
+       "span": 2
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Presentar",
+       "icon": "play",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "shift",
+         "enter"
+        ]
+       },
+       "span": 2
+      },
+      {
+       "label": "Salir",
+       "icon": "close",
+       "action": {
+        "type": "key",
+        "key": "esc"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Pantalla completa",
+       "icon": "expand",
+       "action": {
+        "type": "key",
+        "key": "f11"
+       }
+      },
+      {
+       "label": "Puntero láser",
+       "icon": "magnifier",
+       "action": {
+        "type": "key",
+        "key": "l"
+       }
+      },
+      {
+       "label": "Subtítulos",
+       "icon": "subtitle",
+       "action": {
+        "type": "key",
+        "key": "c"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Primera",
+       "icon": "home",
+       "action": {
+        "type": "key",
+        "key": "home"
+       }
+      },
+      {
+       "label": "Última",
+       "icon": "chapter",
+       "action": {
+        "type": "key",
+        "key": "end"
+       }
+      },
+      {
+       "label": "Preguntas",
+       "icon": "chat",
+       "action": {
+        "type": "key",
+        "key": "a"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chrome",
+   "name": "Mando para Chrome",
+   "category": "Navegadores",
+   "icon": "browser",
+   "description": "Pestañas, zoom, búsqueda e historial en Chrome.",
+   "layout": [
+    {
+     "row": [
+      {
+       "label": "Atrás",
+       "icon": "arrow-left",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "alt",
+         "left"
+        ]
+       }
+      },
+      {
+       "label": "Adelante",
+       "icon": "arrow-right",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "alt",
+         "right"
+        ]
+       }
+      },
+      {
+       "label": "Recargar",
+       "icon": "refresh",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "r"
+        ]
+       }
+      },
+      {
+       "label": "Inicio",
+       "icon": "home",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "alt",
+         "home"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Nueva pestaña",
+       "icon": "plus",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "t"
+        ]
+       }
+      },
+      {
+       "label": "Cerrar pestaña",
+       "icon": "close",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "w"
+        ]
+       }
+      },
+      {
+       "label": "Reabrir pestaña",
+       "icon": "history",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "shift",
+         "t"
+        ]
+       }
+      },
+      {
+       "label": "Pestaña siguiente",
+       "icon": "tab",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "tab"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Barra de direcciones",
+       "icon": "link",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "l"
+        ]
+       },
+       "span": 2
+      },
+      {
+       "label": "Buscar en página",
+       "icon": "search",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "f"
+        ]
+       }
+      },
+      {
+       "label": "Favorito",
+       "icon": "bookmark",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "d"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Zoom −",
+       "icon": "zoom-out",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "-"
+        ]
+       }
+      },
+      {
+       "label": "Zoom 100 %",
+       "icon": "search",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "0"
+        ]
+       }
+      },
+      {
+       "label": "Zoom +",
+       "icon": "zoom-in",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "+"
+        ]
+       }
+      },
+      {
+       "label": "Pantalla completa",
+       "icon": "expand",
+       "action": {
+        "type": "key",
+        "key": "f11"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Historial",
+       "icon": "history",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "h"
+        ]
+       }
+      },
+      {
+       "label": "Descargas",
+       "icon": "download",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "j"
+        ]
+       }
+      },
+      {
+       "label": "Nueva ventana",
+       "icon": "window",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "n"
+        ]
+       }
+      },
+      {
+       "label": "Ventana privada",
+       "icon": "lock",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "shift",
+         "n"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Desplazar arriba",
+       "icon": "arrow-up",
+       "action": {
+        "type": "key",
+        "key": "pageup"
+       }
+      },
+      {
+       "label": "Desplazar abajo",
+       "icon": "arrow-down",
+       "action": {
+        "type": "key",
+        "key": "pagedown"
+       }
+      },
+      {
+       "label": "Principio",
+       "icon": "arrow-up",
+       "action": {
+        "type": "key",
+        "key": "home"
+       }
+      },
+      {
+       "label": "Final",
+       "icon": "arrow-down",
+       "action": {
+        "type": "key",
+        "key": "end"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "edge",
+   "name": "Mando para Edge",
+   "category": "Navegadores",
+   "icon": "browser",
+   "description": "Pestañas, zoom, búsqueda e historial en Edge.",
+   "layout": [
+    {
+     "row": [
+      {
+       "label": "Atrás",
+       "icon": "arrow-left",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "alt",
+         "left"
+        ]
+       }
+      },
+      {
+       "label": "Adelante",
+       "icon": "arrow-right",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "alt",
+         "right"
+        ]
+       }
+      },
+      {
+       "label": "Recargar",
+       "icon": "refresh",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "r"
+        ]
+       }
+      },
+      {
+       "label": "Inicio",
+       "icon": "home",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "alt",
+         "home"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Nueva pestaña",
+       "icon": "plus",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "t"
+        ]
+       }
+      },
+      {
+       "label": "Cerrar pestaña",
+       "icon": "close",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "w"
+        ]
+       }
+      },
+      {
+       "label": "Reabrir pestaña",
+       "icon": "history",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "shift",
+         "t"
+        ]
+       }
+      },
+      {
+       "label": "Pestaña siguiente",
+       "icon": "tab",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "tab"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Barra de direcciones",
+       "icon": "link",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "l"
+        ]
+       },
+       "span": 2
+      },
+      {
+       "label": "Buscar en página",
+       "icon": "search",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "f"
+        ]
+       }
+      },
+      {
+       "label": "Favorito",
+       "icon": "bookmark",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "d"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Zoom −",
+       "icon": "zoom-out",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "-"
+        ]
+       }
+      },
+      {
+       "label": "Zoom 100 %",
+       "icon": "search",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "0"
+        ]
+       }
+      },
+      {
+       "label": "Zoom +",
+       "icon": "zoom-in",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "+"
+        ]
+       }
+      },
+      {
+       "label": "Pantalla completa",
+       "icon": "expand",
+       "action": {
+        "type": "key",
+        "key": "f11"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Historial",
+       "icon": "history",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "h"
+        ]
+       }
+      },
+      {
+       "label": "Descargas",
+       "icon": "download",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "j"
+        ]
+       }
+      },
+      {
+       "label": "Nueva ventana",
+       "icon": "window",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "n"
+        ]
+       }
+      },
+      {
+       "label": "Ventana privada",
+       "icon": "lock",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "shift",
+         "n"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Desplazar arriba",
+       "icon": "arrow-up",
+       "action": {
+        "type": "key",
+        "key": "pageup"
+       }
+      },
+      {
+       "label": "Desplazar abajo",
+       "icon": "arrow-down",
+       "action": {
+        "type": "key",
+        "key": "pagedown"
+       }
+      },
+      {
+       "label": "Principio",
+       "icon": "arrow-up",
+       "action": {
+        "type": "key",
+        "key": "home"
+       }
+      },
+      {
+       "label": "Final",
+       "icon": "arrow-down",
+       "action": {
+        "type": "key",
+        "key": "end"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "firefox",
+   "name": "Mando para Firefox",
+   "category": "Navegadores",
+   "icon": "browser",
+   "description": "Pestañas, zoom, búsqueda e historial en Firefox.",
+   "layout": [
+    {
+     "row": [
+      {
+       "label": "Atrás",
+       "icon": "arrow-left",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "alt",
+         "left"
+        ]
+       }
+      },
+      {
+       "label": "Adelante",
+       "icon": "arrow-right",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "alt",
+         "right"
+        ]
+       }
+      },
+      {
+       "label": "Recargar",
+       "icon": "refresh",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "r"
+        ]
+       }
+      },
+      {
+       "label": "Inicio",
+       "icon": "home",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "alt",
+         "home"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Nueva pestaña",
+       "icon": "plus",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "t"
+        ]
+       }
+      },
+      {
+       "label": "Cerrar pestaña",
+       "icon": "close",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "w"
+        ]
+       }
+      },
+      {
+       "label": "Reabrir pestaña",
+       "icon": "history",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "shift",
+         "t"
+        ]
+       }
+      },
+      {
+       "label": "Pestaña siguiente",
+       "icon": "tab",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "tab"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Barra de direcciones",
+       "icon": "link",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "l"
+        ]
+       },
+       "span": 2
+      },
+      {
+       "label": "Buscar en página",
+       "icon": "search",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "f"
+        ]
+       }
+      },
+      {
+       "label": "Favorito",
+       "icon": "bookmark",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "d"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Zoom −",
+       "icon": "zoom-out",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "-"
+        ]
+       }
+      },
+      {
+       "label": "Zoom 100 %",
+       "icon": "search",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "0"
+        ]
+       }
+      },
+      {
+       "label": "Zoom +",
+       "icon": "zoom-in",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "+"
+        ]
+       }
+      },
+      {
+       "label": "Pantalla completa",
+       "icon": "expand",
+       "action": {
+        "type": "key",
+        "key": "f11"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Historial",
+       "icon": "history",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "h"
+        ]
+       }
+      },
+      {
+       "label": "Descargas",
+       "icon": "download",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "j"
+        ]
+       }
+      },
+      {
+       "label": "Nueva ventana",
+       "icon": "window",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "n"
+        ]
+       }
+      },
+      {
+       "label": "Ventana privada",
+       "icon": "lock",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "shift",
+         "n"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Desplazar arriba",
+       "icon": "arrow-up",
+       "action": {
+        "type": "key",
+        "key": "pageup"
+       }
+      },
+      {
+       "label": "Desplazar abajo",
+       "icon": "arrow-down",
+       "action": {
+        "type": "key",
+        "key": "pagedown"
+       }
+      },
+      {
+       "label": "Principio",
+       "icon": "arrow-up",
+       "action": {
+        "type": "key",
+        "key": "home"
+       }
+      },
+      {
+       "label": "Final",
+       "icon": "arrow-down",
+       "action": {
+        "type": "key",
+        "key": "end"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "opera",
+   "name": "Mando para Opera",
+   "category": "Navegadores",
+   "icon": "browser",
+   "description": "Pestañas, zoom, búsqueda e historial en Opera.",
+   "layout": [
+    {
+     "row": [
+      {
+       "label": "Atrás",
+       "icon": "arrow-left",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "alt",
+         "left"
+        ]
+       }
+      },
+      {
+       "label": "Adelante",
+       "icon": "arrow-right",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "alt",
+         "right"
+        ]
+       }
+      },
+      {
+       "label": "Recargar",
+       "icon": "refresh",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "r"
+        ]
+       }
+      },
+      {
+       "label": "Inicio",
+       "icon": "home",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "alt",
+         "home"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Nueva pestaña",
+       "icon": "plus",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "t"
+        ]
+       }
+      },
+      {
+       "label": "Cerrar pestaña",
+       "icon": "close",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "w"
+        ]
+       }
+      },
+      {
+       "label": "Reabrir pestaña",
+       "icon": "history",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "shift",
+         "t"
+        ]
+       }
+      },
+      {
+       "label": "Pestaña siguiente",
+       "icon": "tab",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "tab"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Barra de direcciones",
+       "icon": "link",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "l"
+        ]
+       },
+       "span": 2
+      },
+      {
+       "label": "Buscar en página",
+       "icon": "search",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "f"
+        ]
+       }
+      },
+      {
+       "label": "Favorito",
+       "icon": "bookmark",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "d"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Zoom −",
+       "icon": "zoom-out",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "-"
+        ]
+       }
+      },
+      {
+       "label": "Zoom 100 %",
+       "icon": "search",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "0"
+        ]
+       }
+      },
+      {
+       "label": "Zoom +",
+       "icon": "zoom-in",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "+"
+        ]
+       }
+      },
+      {
+       "label": "Pantalla completa",
+       "icon": "expand",
+       "action": {
+        "type": "key",
+        "key": "f11"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Historial",
+       "icon": "history",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "h"
+        ]
+       }
+      },
+      {
+       "label": "Descargas",
+       "icon": "download",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "j"
+        ]
+       }
+      },
+      {
+       "label": "Nueva ventana",
+       "icon": "window",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "n"
+        ]
+       }
+      },
+      {
+       "label": "Ventana privada",
+       "icon": "lock",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "shift",
+         "n"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Desplazar arriba",
+       "icon": "arrow-up",
+       "action": {
+        "type": "key",
+        "key": "pageup"
+       }
+      },
+      {
+       "label": "Desplazar abajo",
+       "icon": "arrow-down",
+       "action": {
+        "type": "key",
+        "key": "pagedown"
+       }
+      },
+      {
+       "label": "Principio",
+       "icon": "arrow-up",
+       "action": {
+        "type": "key",
+        "key": "home"
+       }
+      },
+      {
+       "label": "Final",
+       "icon": "arrow-down",
+       "action": {
+        "type": "key",
+        "key": "end"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "youtube",
+   "name": "Mando para YouTube",
+   "category": "Streaming",
+   "icon": "tv",
+   "description": "YouTube web: reproducir, buscar, velocidad, subtítulos y modo cine.",
+   "layout": [
+    {
+     "row": [
+      {
+       "label": "Abrir en el navegador",
+       "icon": "launch",
+       "action": {
+        "type": "url",
+        "target": "https://www.youtube.com"
+       },
+       "span": 2
+      },
+      {
+       "label": "Pantalla completa",
+       "icon": "expand",
+       "action": {
+        "type": "key",
+        "key": "f"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "10 s atrás",
+       "icon": "back",
+       "action": {
+        "type": "key",
+        "key": "j"
+       }
+      },
+      {
+       "label": "Reproducir/Pausa",
+       "icon": "play",
+       "action": {
+        "type": "key",
+        "key": "k"
+       },
+       "span": 2
+      },
+      {
+       "label": "10 s adelante",
+       "icon": "forward",
+       "action": {
+        "type": "key",
+        "key": "l"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Volumen −",
+       "icon": "volume-down",
+       "action": {
+        "type": "key",
+        "key": "down"
+       }
+      },
+      {
+       "label": "Silencio",
+       "icon": "mute",
+       "action": {
+        "type": "key",
+        "key": "m"
+       }
+      },
+      {
+       "label": "Volumen +",
+       "icon": "volume",
+       "action": {
+        "type": "key",
+        "key": "up"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Subtítulos",
+       "icon": "subtitle",
+       "action": {
+        "type": "key",
+        "key": "c"
+       }
+      },
+      {
+       "label": "Salir de pantalla completa",
+       "icon": "fullscreen-exit",
+       "action": {
+        "type": "key",
+        "key": "esc"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Modo cine",
+       "icon": "film",
+       "action": {
+        "type": "key",
+        "key": "t"
+       }
+      },
+      {
+       "label": "Mini reproductor",
+       "icon": "pip",
+       "action": {
+        "type": "key",
+        "key": "i"
+       }
+      },
+      {
+       "label": "Vídeo anterior",
+       "icon": "prev",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "shift",
+         "p"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Más lento",
+       "icon": "speed",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "shift",
+         ","
+        ]
+       }
+      },
+      {
+       "label": "Más rápido",
+       "icon": "speed",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "shift",
+         "."
+        ]
+       }
+      },
+      {
+       "label": "Buscar",
+       "icon": "search",
+       "action": {
+        "type": "key",
+        "key": "/"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "10 s atrás",
+       "icon": "back",
+       "action": {
+        "type": "key",
+        "key": "j"
+       }
+      },
+      {
+       "label": "10 s adelante",
+       "icon": "forward",
+       "action": {
+        "type": "key",
+        "key": "l"
+       }
+      },
+      {
+       "label": "Siguiente vídeo",
+       "icon": "next",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "shift",
+         "n"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "netflix",
+   "name": "Mando para Netflix",
+   "category": "Streaming",
+   "icon": "tv",
+   "description": "Netflix web: reproducir, buscar, subtítulos y episodio siguiente.",
+   "layout": [
+    {
+     "row": [
+      {
+       "label": "Abrir en el navegador",
+       "icon": "launch",
+       "action": {
+        "type": "url",
+        "target": "https://www.netflix.com"
+       },
+       "span": 2
+      },
+      {
+       "label": "Pantalla completa",
+       "icon": "expand",
+       "action": {
+        "type": "key",
+        "key": "f"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Atrás",
+       "icon": "back",
+       "action": {
+        "type": "key",
+        "key": "left"
+       }
+      },
+      {
+       "label": "Reproducir/Pausa",
+       "icon": "play",
+       "action": {
+        "type": "key",
+        "key": "space"
+       },
+       "span": 2
+      },
+      {
+       "label": "Adelante",
+       "icon": "forward",
+       "action": {
+        "type": "key",
+        "key": "right"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Volumen −",
+       "icon": "volume-down",
+       "action": {
+        "type": "key",
+        "key": "down"
+       }
+      },
+      {
+       "label": "Silencio",
+       "icon": "mute",
+       "action": {
+        "type": "key",
+        "key": "m"
+       }
+      },
+      {
+       "label": "Volumen +",
+       "icon": "volume",
+       "action": {
+        "type": "key",
+        "key": "up"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Salir de pantalla completa",
+       "icon": "fullscreen-exit",
+       "action": {
+        "type": "key",
+        "key": "esc"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "10 s atrás",
+       "icon": "back",
+       "action": {
+        "type": "key",
+        "key": "j"
+       }
+      },
+      {
+       "label": "10 s adelante",
+       "icon": "forward",
+       "action": {
+        "type": "key",
+        "key": "l"
+       }
+      },
+      {
+       "label": "Saltar intro",
+       "icon": "next",
+       "action": {
+        "type": "key",
+        "key": "s"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "twitch",
+   "name": "Mando para Twitch",
+   "category": "Streaming",
+   "icon": "tv",
+   "description": "Twitch web: directo, chat y pantalla completa.",
+   "layout": [
+    {
+     "row": [
+      {
+       "label": "Abrir en el navegador",
+       "icon": "launch",
+       "action": {
+        "type": "url",
+        "target": "https://www.twitch.tv"
+       },
+       "span": 2
+      },
+      {
+       "label": "Pantalla completa",
+       "icon": "expand",
+       "action": {
+        "type": "key",
+        "key": "f"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Atrás",
+       "icon": "back",
+       "action": {
+        "type": "key",
+        "key": "left"
+       }
+      },
+      {
+       "label": "Reproducir/Pausa",
+       "icon": "play",
+       "action": {
+        "type": "key",
+        "key": "space"
+       },
+       "span": 2
+      },
+      {
+       "label": "Adelante",
+       "icon": "forward",
+       "action": {
+        "type": "key",
+        "key": "right"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Volumen −",
+       "icon": "volume-down",
+       "action": {
+        "type": "key",
+        "key": "down"
+       }
+      },
+      {
+       "label": "Silencio",
+       "icon": "mute",
+       "action": {
+        "type": "key",
+        "key": "m"
+       }
+      },
+      {
+       "label": "Volumen +",
+       "icon": "volume",
+       "action": {
+        "type": "key",
+        "key": "up"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Salir de pantalla completa",
+       "icon": "fullscreen-exit",
+       "action": {
+        "type": "key",
+        "key": "esc"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Modo teatro",
+       "icon": "film",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "alt",
+         "t"
+        ]
+       }
+      },
+      {
+       "label": "Silencio",
+       "icon": "mute",
+       "action": {
+        "type": "key",
+        "key": "m"
+       }
+      },
+      {
+       "label": "Buscar",
+       "icon": "search",
+       "action": {
+        "type": "key",
+        "key": "/"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "disney-plus",
+   "name": "Mando para Disney+",
+   "category": "Streaming",
+   "icon": "tv",
+   "description": "Disney+ web: reproducir y buscar.",
+   "layout": [
+    {
+     "row": [
+      {
+       "label": "Abrir en el navegador",
+       "icon": "launch",
+       "action": {
+        "type": "url",
+        "target": "https://www.disneyplus.com"
+       },
+       "span": 2
+      },
+      {
+       "label": "Pantalla completa",
+       "icon": "expand",
+       "action": {
+        "type": "key",
+        "key": "f"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Atrás",
+       "icon": "back",
+       "action": {
+        "type": "key",
+        "key": "left"
+       }
+      },
+      {
+       "label": "Reproducir/Pausa",
+       "icon": "play",
+       "action": {
+        "type": "key",
+        "key": "space"
+       },
+       "span": 2
+      },
+      {
+       "label": "Adelante",
+       "icon": "forward",
+       "action": {
+        "type": "key",
+        "key": "right"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Volumen −",
+       "icon": "volume-down",
+       "action": {
+        "type": "key",
+        "key": "down"
+       }
+      },
+      {
+       "label": "Silencio",
+       "icon": "mute",
+       "action": {
+        "type": "key",
+        "key": "m"
+       }
+      },
+      {
+       "label": "Volumen +",
+       "icon": "volume",
+       "action": {
+        "type": "key",
+        "key": "up"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Salir de pantalla completa",
+       "icon": "fullscreen-exit",
+       "action": {
+        "type": "key",
+        "key": "esc"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prime-video",
+   "name": "Mando para Prime Video",
+   "category": "Streaming",
+   "icon": "tv",
+   "description": "Prime Video web: reproducir, buscar y subtítulos.",
+   "layout": [
+    {
+     "row": [
+      {
+       "label": "Abrir en el navegador",
+       "icon": "launch",
+       "action": {
+        "type": "url",
+        "target": "https://www.primevideo.com"
+       },
+       "span": 2
+      },
+      {
+       "label": "Pantalla completa",
+       "icon": "expand",
+       "action": {
+        "type": "key",
+        "key": "f"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Atrás",
+       "icon": "back",
+       "action": {
+        "type": "key",
+        "key": "left"
+       }
+      },
+      {
+       "label": "Reproducir/Pausa",
+       "icon": "play",
+       "action": {
+        "type": "key",
+        "key": "space"
+       },
+       "span": 2
+      },
+      {
+       "label": "Adelante",
+       "icon": "forward",
+       "action": {
+        "type": "key",
+        "key": "right"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Volumen −",
+       "icon": "volume-down",
+       "action": {
+        "type": "key",
+        "key": "down"
+       }
+      },
+      {
+       "label": "Silencio",
+       "icon": "mute",
+       "action": {
+        "type": "key",
+        "key": "m"
+       }
+      },
+      {
+       "label": "Volumen +",
+       "icon": "volume",
+       "action": {
+        "type": "key",
+        "key": "up"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Salir de pantalla completa",
+       "icon": "fullscreen-exit",
+       "action": {
+        "type": "key",
+        "key": "esc"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "crunchyroll",
+   "name": "Mando para Crunchyroll",
+   "category": "Streaming",
+   "icon": "tv",
+   "description": "Crunchyroll web: reproducir y pantalla completa.",
+   "layout": [
+    {
+     "row": [
+      {
+       "label": "Abrir en el navegador",
+       "icon": "launch",
+       "action": {
+        "type": "url",
+        "target": "https://www.crunchyroll.com"
+       },
+       "span": 2
+      },
+      {
+       "label": "Pantalla completa",
+       "icon": "expand",
+       "action": {
+        "type": "key",
+        "key": "f"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Atrás",
+       "icon": "back",
+       "action": {
+        "type": "key",
+        "key": "left"
+       }
+      },
+      {
+       "label": "Reproducir/Pausa",
+       "icon": "play",
+       "action": {
+        "type": "key",
+        "key": "space"
+       },
+       "span": 2
+      },
+      {
+       "label": "Adelante",
+       "icon": "forward",
+       "action": {
+        "type": "key",
+        "key": "right"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Volumen −",
+       "icon": "volume-down",
+       "action": {
+        "type": "key",
+        "key": "down"
+       }
+      },
+      {
+       "label": "Silencio",
+       "icon": "mute",
+       "action": {
+        "type": "key",
+        "key": "m"
+       }
+      },
+      {
+       "label": "Volumen +",
+       "icon": "volume",
+       "action": {
+        "type": "key",
+        "key": "up"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Salir de pantalla completa",
+       "icon": "fullscreen-exit",
+       "action": {
+        "type": "key",
+        "key": "esc"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zoom",
+   "name": "Mando para Zoom",
+   "category": "Comunicación",
+   "icon": "video-cam",
+   "description": "Zoom: micrófono, cámara, compartir y mano levantada.",
+   "layout": [
+    {
+     "row": [
+      {
+       "label": "Silenciar / activar micro",
+       "icon": "mic",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "alt",
+         "a"
+        ]
+       },
+       "span": 2
+      },
+      {
+       "label": "Cámara",
+       "icon": "video-cam",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "alt",
+         "v"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Compartir pantalla",
+       "icon": "share",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "alt",
+         "s"
+        ]
+       }
+      },
+      {
+       "label": "Chat",
+       "icon": "chat",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "alt",
+         "h"
+        ]
+       }
+      },
+      {
+       "label": "Participantes",
+       "icon": "user",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "alt",
+         "u"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Levantar la mano",
+       "icon": "hand",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "alt",
+         "y"
+        ]
+       }
+      },
+      {
+       "label": "Pantalla completa",
+       "icon": "expand",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "alt",
+         "f"
+        ]
+       }
+      },
+      {
+       "label": "Grabar",
+       "icon": "camera",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "alt",
+         "r"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Salir",
+       "icon": "close",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "alt",
+         "q"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "blender-numpad",
+   "name": "Blender numpad",
+   "category": "Creación",
+   "icon": "cube",
+   "description": "Vistas numéricas de Blender para quien no tiene bloque numérico.",
+   "layout": [
+    {
+     "row": [
+      {
+       "label": "Vista 7",
+       "icon": "cube",
+       "action": {
+        "type": "key",
+        "key": "numpad7"
+       }
+      },
+      {
+       "label": "Vista 8",
+       "icon": "cube",
+       "action": {
+        "type": "key",
+        "key": "numpad8"
+       }
+      },
+      {
+       "label": "Vista 9",
+       "icon": "cube",
+       "action": {
+        "type": "key",
+        "key": "numpad9"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Vista 4",
+       "icon": "cube",
+       "action": {
+        "type": "key",
+        "key": "numpad4"
+       }
+      },
+      {
+       "label": "Vista 5",
+       "icon": "cube",
+       "action": {
+        "type": "key",
+        "key": "numpad5"
+       }
+      },
+      {
+       "label": "Vista 6",
+       "icon": "cube",
+       "action": {
+        "type": "key",
+        "key": "numpad6"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Vista 1",
+       "icon": "cube",
+       "action": {
+        "type": "key",
+        "key": "numpad1"
+       }
+      },
+      {
+       "label": "Vista 2",
+       "icon": "cube",
+       "action": {
+        "type": "key",
+        "key": "numpad2"
+       }
+      },
+      {
+       "label": "Vista 3",
+       "icon": "cube",
+       "action": {
+        "type": "key",
+        "key": "numpad3"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Vista cámara",
+       "icon": "camera",
+       "action": {
+        "type": "key",
+        "key": "numpad0"
+       }
+      },
+      {
+       "label": "Vista frontal",
+       "icon": "cube",
+       "action": {
+        "type": "key",
+        "key": "numpad1"
+       }
+      },
+      {
+       "label": "Vista lateral",
+       "icon": "cube",
+       "action": {
+        "type": "key",
+        "key": "numpad3"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Vista superior",
+       "icon": "cube",
+       "action": {
+        "type": "key",
+        "key": "numpad7"
+       }
+      },
+      {
+       "label": "Perspectiva",
+       "icon": "cube",
+       "action": {
+        "type": "key",
+        "key": "numpad5"
+       }
+      },
+      {
+       "label": "Centrar selección",
+       "icon": "search",
+       "action": {
+        "type": "key",
+        "key": "decimal"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "blender-avanzado",
+   "name": "Blender avanzado",
+   "category": "Creación",
+   "icon": "cube",
+   "description": "Blender: modos, transformaciones y render.",
+   "layout": [
+    {
+     "row": [
+      {
+       "label": "Mover",
+       "icon": "mouse",
+       "action": {
+        "type": "key",
+        "key": "g"
+       }
+      },
+      {
+       "label": "Rotar",
+       "icon": "rotate",
+       "action": {
+        "type": "key",
+        "key": "r"
+       }
+      },
+      {
+       "label": "Escalar",
+       "icon": "expand",
+       "action": {
+        "type": "key",
+        "key": "s"
+       }
+      },
+      {
+       "label": "Confirmar",
+       "icon": "check",
+       "action": {
+        "type": "key",
+        "key": "enter"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Modo edición",
+       "icon": "grid",
+       "action": {
+        "type": "key",
+        "key": "tab"
+       }
+      },
+      {
+       "label": "Añadir objeto",
+       "icon": "plus",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "shift",
+         "a"
+        ]
+       }
+      },
+      {
+       "label": "Duplicar",
+       "icon": "copy",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "shift",
+         "d"
+        ]
+       }
+      },
+      {
+       "label": "Borrar",
+       "icon": "trash",
+       "action": {
+        "type": "key",
+        "key": "x"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Deshacer",
+       "icon": "back",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "z"
+        ]
+       }
+      },
+      {
+       "label": "Rehacer",
+       "icon": "forward",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "shift",
+         "z"
+        ]
+       }
+      },
+      {
+       "label": "Guardar",
+       "icon": "save",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "s"
+        ]
+       }
+      },
+      {
+       "label": "Buscar función",
+       "icon": "search",
+       "action": {
+        "type": "key",
+        "key": "f3"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Renderizar",
+       "icon": "camera",
+       "action": {
+        "type": "key",
+        "key": "f12"
+       }
+      },
+      {
+       "label": "Animación",
+       "icon": "film",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "f12"
+        ]
+       }
+      },
+      {
+       "label": "Reproducir animación",
+       "icon": "play",
+       "action": {
+        "type": "key",
+        "key": "space"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Vista cámara",
+       "icon": "camera",
+       "action": {
+        "type": "key",
+        "key": "numpad0"
+       }
+      },
+      {
+       "label": "Perspectiva",
+       "icon": "cube",
+       "action": {
+        "type": "key",
+        "key": "numpad5"
+       }
+      },
+      {
+       "label": "Centrar",
+       "icon": "search",
+       "action": {
+        "type": "key",
+        "key": "decimal"
+       }
+      },
+      {
+       "label": "Ocultar",
+       "icon": "monitor",
+       "action": {
+        "type": "key",
+        "key": "h"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "minecraft",
+   "name": "Mando para Minecraft",
+   "category": "Juegos",
+   "icon": "game",
+   "description": "Minecraft: inventario, chat, perspectiva y pausa.",
+   "layout": [
+    {
+     "row": [
+      {
+       "label": "Inventario",
+       "icon": "grid",
+       "action": {
+        "type": "key",
+        "key": "e"
+       }
+      },
+      {
+       "label": "Chat",
+       "icon": "chat",
+       "action": {
+        "type": "key",
+        "key": "t"
+       }
+      },
+      {
+       "label": "Comando",
+       "icon": "terminal",
+       "action": {
+        "type": "key",
+        "key": "/"
+       }
+      },
+      {
+       "label": "Pausa",
+       "icon": "pause",
+       "action": {
+        "type": "key",
+        "key": "esc"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Perspectiva",
+       "icon": "camera",
+       "action": {
+        "type": "key",
+        "key": "f5"
+       }
+      },
+      {
+       "label": "Captura",
+       "icon": "camera",
+       "action": {
+        "type": "key",
+        "key": "f2"
+       }
+      },
+      {
+       "label": "Pantalla completa",
+       "icon": "expand",
+       "action": {
+        "type": "key",
+        "key": "f11"
+       }
+      },
+      {
+       "label": "Soltar objeto",
+       "icon": "download",
+       "action": {
+        "type": "key",
+        "key": "q"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Avanzar",
+       "icon": "arrow-up",
+       "action": {
+        "type": "key",
+        "key": "w"
+       }
+      },
+      {
+       "label": "Izquierda",
+       "icon": "arrow-left",
+       "action": {
+        "type": "key",
+        "key": "a"
+       }
+      },
+      {
+       "label": "Retroceder",
+       "icon": "arrow-down",
+       "action": {
+        "type": "key",
+        "key": "s"
+       }
+      },
+      {
+       "label": "Derecha",
+       "icon": "arrow-right",
+       "action": {
+        "type": "key",
+        "key": "d"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Saltar",
+       "icon": "arrow-up",
+       "action": {
+        "type": "key",
+        "key": "space"
+       }
+      },
+      {
+       "label": "Agacharse",
+       "icon": "arrow-down",
+       "action": {
+        "type": "key",
+        "key": "shift"
+       }
+      },
+      {
+       "label": "Correr",
+       "icon": "forward",
+       "action": {
+        "type": "key",
+        "key": "ctrl"
+       }
+      },
+      {
+       "label": "Lista de jugadores",
+       "icon": "user",
+       "action": {
+        "type": "key",
+        "key": "tab"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fotos-windows",
+   "name": "Fotos de Windows",
+   "category": "Fotos",
+   "icon": "image",
+   "description": "Fotos de Windows: pasar, zoom, girar y presentación.",
+   "layout": [
+    {
+     "row": [
+      {
+       "label": "Anterior",
+       "icon": "prev",
+       "action": {
+        "type": "key",
+        "key": "left"
+       }
+      },
+      {
+       "label": "Siguiente",
+       "icon": "next",
+       "action": {
+        "type": "key",
+        "key": "right"
+       },
+       "span": 2
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Zoom +",
+       "icon": "zoom-in",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "+"
+        ]
+       }
+      },
+      {
+       "label": "Zoom −",
+       "icon": "zoom-out",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "-"
+        ]
+       }
+      },
+      {
+       "label": "Zoom 100 %",
+       "icon": "search",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "0"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Girar",
+       "icon": "rotate",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "r"
+        ]
+       }
+      },
+      {
+       "label": "Presentación",
+       "icon": "play",
+       "action": {
+        "type": "key",
+        "key": "f5"
+       }
+      },
+      {
+       "label": "Pantalla completa",
+       "icon": "expand",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "alt",
+         "enter"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Borrar",
+       "icon": "trash",
+       "action": {
+        "type": "key",
+        "key": "delete"
+       }
+      },
+      {
+       "label": "Guardar copia",
+       "icon": "save",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "s"
+        ]
+       }
+      },
+      {
+       "label": "Imprimir",
+       "icon": "print",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "p"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reproductor-windows",
+   "name": "Reproductor de Windows",
+   "category": "Vídeo",
+   "icon": "video",
+   "description": "Reproductor multimedia de Windows (Media Player).",
+   "layout": [
+    {
+     "row": [
+      {
+       "label": "Atrás",
+       "icon": "back",
+       "action": {
+        "type": "key",
+        "key": "left"
+       }
+      },
+      {
+       "label": "Anterior",
+       "icon": "prev",
+       "action": {
+        "type": "key",
+        "key": "p"
+       }
+      },
+      {
+       "label": "Reproducir/Pausa",
+       "icon": "play",
+       "action": {
+        "type": "key",
+        "key": "space"
+       },
+       "span": 2
+      },
+      {
+       "label": "Siguiente",
+       "icon": "next",
+       "action": {
+        "type": "key",
+        "key": "n"
+       }
+      },
+      {
+       "label": "Adelante",
+       "icon": "forward",
+       "action": {
+        "type": "key",
+        "key": "right"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Pantalla completa",
+       "icon": "expand",
+       "action": {
+        "type": "key",
+        "key": "f11"
+       },
+       "span": 2
+      },
+      {
+       "label": "Silencio",
+       "icon": "mute",
+       "action": {
+        "type": "key",
+        "key": "m"
+       }
+      },
+      {
+       "label": "Volumen −",
+       "icon": "volume-down",
+       "action": {
+        "type": "key",
+        "key": "down"
+       }
+      },
+      {
+       "label": "Volumen +",
+       "icon": "volume",
+       "action": {
+        "type": "key",
+        "key": "up"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Buscar",
+       "icon": "search",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "f"
+        ]
+       }
+      },
+      {
+       "label": "Mini reproductor",
+       "icon": "pip",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "m"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Volumen del sistema",
+       "slider": {
+        "min": 0,
+        "max": 100,
+        "action": {
+         "type": "media",
+         "key": "volup"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stremio",
+   "name": "Mando para Stremio",
+   "category": "Centro multimedia",
+   "icon": "tv",
+   "description": "Stremio: reproducir, buscar y pantalla completa.",
+   "layout": [
+    {
+     "row": [
+      {
+       "label": "Abrir en el navegador",
+       "icon": "launch",
+       "action": {
+        "type": "url",
+        "target": "https://web.stremio.com"
+       },
+       "span": 2
+      },
+      {
+       "label": "Pantalla completa",
+       "icon": "expand",
+       "action": {
+        "type": "key",
+        "key": "f"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Atrás",
+       "icon": "back",
+       "action": {
+        "type": "key",
+        "key": "left"
+       }
+      },
+      {
+       "label": "Reproducir/Pausa",
+       "icon": "play",
+       "action": {
+        "type": "key",
+        "key": "space"
+       },
+       "span": 2
+      },
+      {
+       "label": "Adelante",
+       "icon": "forward",
+       "action": {
+        "type": "key",
+        "key": "right"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Volumen −",
+       "icon": "volume-down",
+       "action": {
+        "type": "key",
+        "key": "down"
+       }
+      },
+      {
+       "label": "Silencio",
+       "icon": "mute",
+       "action": {
+        "type": "key",
+        "key": "m"
+       }
+      },
+      {
+       "label": "Volumen +",
+       "icon": "volume",
+       "action": {
+        "type": "key",
+        "key": "up"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Subtítulos",
+       "icon": "subtitle",
+       "action": {
+        "type": "key",
+        "key": "s"
+       }
+      },
+      {
+       "label": "Salir de pantalla completa",
+       "icon": "fullscreen-exit",
+       "action": {
+        "type": "key",
+        "key": "esc"
+       }
+      }
+     ]
+    },
+    {
+     "row": [
+      {
+       "label": "Buscar",
+       "icon": "search",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "k"
+        ]
+       }
+      },
+      {
+       "label": "Biblioteca",
+       "icon": "list",
+       "action": {
+        "type": "combo",
+        "keys": [
+         "ctrl",
+         "l"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

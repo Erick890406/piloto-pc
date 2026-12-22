@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Piloto-PC</string>
+    <string name="widget_descripcion">Acciones rápidas para tu PC: reproducir, volumen, bloquear, despertar</string>
+</resources>

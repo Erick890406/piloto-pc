@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:background="@drawable/fondo_widget">
+
+    <TextView
+        android:id="@+id/widget_titulo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Piloto-PC"
+        android:textColor="#FFB224"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:includeFontPadding="false"
+        android:paddingBottom="8dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/widget_b0"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginEnd="6dp"
+            android:background="@drawable/fondo_boton_widget"
+            android:textColor="#ECE9E2"
+            android:textSize="12sp"
+            android:textAllCaps="false"
+            android:includeFontPadding="false" />
+
+        <Button
+            android:id="@+id/widget_b1"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginEnd="6dp"
+            android:background="@drawable/fondo_boton_widget"
+            android:textColor="#ECE9E2"
+            android:textSize="12sp"
+            android:textAllCaps="false"
+            android:includeFontPadding="false" />
+
+        <Button
+            android:id="@+id/widget_b2"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginEnd="6dp"
+            android:background="@drawable/fondo_boton_widget"
+            android:textColor="#ECE9E2"
+            android:textSize="12sp"
+            android:textAllCaps="false"
+            android:includeFontPadding="false" />
+
+        <Button
+            android:id="@+id/widget_b3"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@drawable/fondo_boton_widget"
+            android:textColor="#ECE9E2"
+            android:textSize="12sp"
+            android:textAllCaps="false"
+            android:includeFontPadding="false" />
+    </LinearLayout>
+</LinearLayout>
