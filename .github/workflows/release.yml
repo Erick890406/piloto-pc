@@ -18,7 +18,7 @@ jobs:
           dotnet-version: "8.0.x"
       - name: Compilar servidor Windows
         run: |
-          cd servidor && ./publicar.sh
+          cd servidor && bash publicar.sh
           test -f dist/PilotoPC.exe
       - name: Empaquetar ZIP de Windows
         run: |
